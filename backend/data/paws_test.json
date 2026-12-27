@@ -1,0 +1,3002 @@
+[
+  {
+    "id": 800,
+    "sentence1": "An independent analysis postulates that alternative vowels no longer exist in Standard Polish as nasal phonemes .",
+    "sentence2": "An alternative analysis postulates that nasal vowels in standard Polish no longer exist like independent phonemes .",
+    "label": 0
+  },
+  {
+    "id": 912,
+    "sentence1": "As it is the world 's most extensive event of this type popular traffic jams can build up .",
+    "sentence2": "As it is the world 's most popular event of this type , extensive traffic jams can be built up .",
+    "label": 0
+  },
+  {
+    "id": 2123,
+    "sentence1": "Both trains are dragged by a Guwahati Loco Shed based WDM-2 diesel locomotive from Dibrugarh to Rangiya and vice versa .",
+    "sentence2": "Both trains are hauled by a Guwahati Loco Shed based WDM-2 diesel locomotive from Rangiya to Dibrugarh and vice versa .",
+    "label": 1
+  },
+  {
+    "id": 2128,
+    "sentence1": "The most important rivers of the district are the Willkanuta on the right border of the district and the Sallqa Mayu , one of its western tributaries .",
+    "sentence2": "The most important rivers of the district are the Willkanuta at the western border of the district and the Sallqa Mayu , one of its right tributaries .",
+    "label": 0
+  },
+  {
+    "id": 4560,
+    "sentence1": "It is present in Asia in Japan .",
+    "sentence2": "In Japan , it is present in Asia .",
+    "label": 1
+  },
+  {
+    "id": 3957,
+    "sentence1": "For the first time in league history , Paul Gait of Rochester played against his twin brother Gary Gait of Philadelphia .",
+    "sentence2": "For the first time in the history of the league , Paul Gait played for Rochester against his twin brother Gary Gait of Philadelphia .",
+    "label": 1
+  },
+  {
+    "id": 7010,
+    "sentence1": "There are quite a number of festivals and traditions in Catalonia ( Spain ) .",
+    "sentence2": "In Catalonia ( Spain ) there are a number of festivals and traditions .",
+    "label": 1
+  },
+  {
+    "id": 5408,
+    "sentence1": "Ling Tong wiped Sun Quan 's tears and said : `` Gongji '' , let the dead walk .",
+    "sentence2": "Sun Quan wiped Ling Tong 's tears and said , `` Gongji , let the dead go .",
+    "label": 0
+  },
+  {
+    "id": 5547,
+    "sentence1": "Pierre Pierre Francois Tardieu was born in Paris around 1711 , the son of Jean Tardieu .",
+    "sentence2": "Jean Tardieu was born in Paris around 1711 as the son of Pierre Francois Tardieu .",
+    "label": 0
+  },
+  {
+    "id": 4127,
+    "sentence1": "Marcia and Lacey appeared on cancelled I Love Money 3 , where Marcia was the first to be eliminated , and Lacey arrived in sixth place .",
+    "sentence2": "Marcia appeared in cancelled I Love Money 3 , where Lacey was first eliminated , and Marcia and Lacey came to sixth place .",
+    "label": 0
+  },
+  {
+    "id": 7536,
+    "sentence1": "At the 2010 Sony Ericsson Open he defeated Novak Djokovic and the 2007 titlist and second seed Richard Gasquet .",
+    "sentence2": "At the Sony Ericsson Open in 2010 , he defeated Novak Djokovic and the 2007 title and second seed Richard Gasquet .",
+    "label": 1
+  },
+  {
+    "id": 7308,
+    "sentence1": "The exhibition was opened by S\u00e9amus Hegarty , Bishop of Derry , a former student and a former patron of the school .",
+    "sentence2": "The exhibition was opened by S\u00e9amus Hegarty , Bishop of Derry , a former student and a past patron of the school .",
+    "label": 1
+  },
+  {
+    "id": 1656,
+    "sentence1": "Cells contain numerous lipid droplets , abundant mitochondria and a complex smooth endoplasmic reticulum .",
+    "sentence2": "The cells contain abundant lipid droplets , numerous mitochondria and a complex smooth endoplasmic reticulum .",
+    "label": 1
+  },
+  {
+    "id": 7726,
+    "sentence1": "On February 25 , 2005 , Coachman appeared at another live event and was interviewed again by Graham before striking him out .",
+    "sentence2": "On February 25 , 2005 , Coachman appeared at another live event and was again interviewed by Graham before knocking him out .",
+    "label": 1
+  },
+  {
+    "id": 1244,
+    "sentence1": "The director of the film , which was based on the 1916 novel of the name of William Siter Dodge , was Henry Irving .",
+    "sentence2": "Henry Irving was the director of the film which was based on the 1916 novel of the name by William Seiter Dodge .",
+    "label": 1
+  },
+  {
+    "id": 1580,
+    "sentence1": "Stoya was born to Jessica Stoyadinovich in Wilmington , North Carolina , a Serbian father and a Scottish mother .",
+    "sentence2": "As Jessica Stoyadinovich in Wilmington , North Carolina , Stoya was born into a Scottish father and a Serbian mother .",
+    "label": 0
+  },
+  {
+    "id": 2308,
+    "sentence1": "Lielb\u0113rze is a village in Auri Parish and Dobele Municipality in the historical region of Zemgale , and the Zemgale Planning Region in Latvia .",
+    "sentence2": "Lielb\u0113rze is a village in Latvia and the Dobele municipality in the historic region of Zemgale , and the Zemgale Planning Region in Auri Parish .",
+    "label": 0
+  },
+  {
+    "id": 262,
+    "sentence1": "Most individualistic anarchists supported anarcho-syndicalism and communist anarchism , while a few Jewish anarchists were .",
+    "sentence2": "Most Jewish anarchists supported anarchosyndicalism and communist anarchism , while a few individualist anarchists were .",
+    "label": 0
+  },
+  {
+    "id": 3873,
+    "sentence1": "The College was founded in 1438 by Henry Chichele from England and Henry VI ( fellow of New College and Archbishop of Canterbury ) .",
+    "sentence2": "The college was founded in 1438 by Henry VI of England and Henry Chichele ( fellow of the New College and Archbishop of Canterbury ) .",
+    "label": 0
+  },
+  {
+    "id": 541,
+    "sentence1": "Arthur Wrottesley , 3rd Baron Wrottesley ( June 17 , 1824 - December 28 , 1910 ) , was a liberal peer and British politician .",
+    "sentence2": "Arthur Wrottesley , 3rd Baron Wrottesley ( 17 June 1824 -- 28 December 1910 ) , was a Liberal peer and British politician .",
+    "label": 1
+  },
+  {
+    "id": 4976,
+    "sentence1": "Anchorage is 17 miles by air and 47 miles by road from Wasilla , the largest city in Alaska .",
+    "sentence2": "Wasilla is 17 miles by air and 47 miles on the road from Anchorage , the largest city in Alaska .",
+    "label": 0
+  },
+  {
+    "id": 2607,
+    "sentence1": "The election of the Oldham Metropolitan Borough Council in 1999 took place on 6 May 1999 to elect the members of the Oldham Council in Greater Manchester , England .",
+    "sentence2": "The election of the Oldham Council in 1999 took place on 6 May 1999 to elect members of the Oldham Metropolitan Borough Council in the Greater Manchester , England .",
+    "label": 0
+  },
+  {
+    "id": 1436,
+    "sentence1": "Rmetrics is a free , open and open development software project for computational finance teaching .",
+    "sentence2": "Rmetrics is a free , open source and open development software project for teaching computational finance .",
+    "label": 1
+  },
+  {
+    "id": 2657,
+    "sentence1": "Moyano retained his reelection as CGT head , however , and secured the support of 134 unions , including most of the larger ones .",
+    "sentence2": "Moyano , however , retained his re-election as CGT - head and secured the support of 134 unions , including most of the bigger ones .",
+    "label": 1
+  },
+  {
+    "id": 7595,
+    "sentence1": "With the royal and amateur patronage a clearer parochial structure was developed , based around local churches .",
+    "sentence2": "With royal and lay patronage , a clearer parochial structure based around local churches was developed .",
+    "label": 1
+  },
+  {
+    "id": 4970,
+    "sentence1": "For this reason , Castello di Monterone was severely damaged by military attacks , particularly by Braccio da Montone or Malatesta Baglioni ( around 1416 and 1582 ) .",
+    "sentence2": "For this reason , Castello di Monterone was damaged mainly by military attacks , seriously by Braccio da Montone or Malatesta Baglioni ( around 1416 and 1582 ) .",
+    "label": 0
+  },
+  {
+    "id": 3027,
+    "sentence1": "It was produced by Eric Armstrong , written by Jacquie Barnbrook and written by Jeff Wolverton .",
+    "sentence2": "It was written by Jeff Wolverton , headed by Eric Armstrong and produced by Jacquie Barnbrook .",
+    "label": 0
+  },
+  {
+    "id": 5392,
+    "sentence1": "Born in Lee County , Mississippi , Sawyer moved with his parents to Shelby County , Alabama .",
+    "sentence2": "Sawyer was born in the Shelby County , Alabama , and moved with his parents to Lee County , Mississippi .",
+    "label": 0
+  },
+  {
+    "id": 3414,
+    "sentence1": "However , available evidence suggests that poor larval lupine is a senescent wild food source .",
+    "sentence2": "Available evidence , however , suggests that poor Lupine is a senescent wild food .",
+    "label": 1
+  },
+  {
+    "id": 3024,
+    "sentence1": "In 1885 , the first bicycle ( Safety Cycle ) was built in Queensland by Reginald Blunt of Bulimba and proudly driven by Brisbane cyclist Peter Dowd .",
+    "sentence2": "The first bicycle ( safety cycle ) was built in 1885 by Reginald Blunt from Brisbane in Queensland and proudly carried on by Bulimba - cyclist Peter Dowd .",
+    "label": 0
+  },
+  {
+    "id": 4459,
+    "sentence1": "Also in 2015 , she took first place at the Pan American Cross Country Cup in 2015 and second place at the NACAC Championships in track athletics in the 5000 meters in 2015 .",
+    "sentence2": "Also in 2015 , she took second at the 2015 Pan American Cross Country Cup and first at the 2015 NACAC Championships in Athletics in the 5000 meters .",
+    "label": 0
+  },
+  {
+    "id": 7965,
+    "sentence1": "After missing a week , the series returned on Monday 9 July at 10pm , cut from one hour to 30 minutes and reduced from six episodes to five .",
+    "sentence2": "The series returned on Monday , July 9 at 10 pm , after a missing week , from one hour to 30 minutes and from six episodes to five .",
+    "label": 0
+  },
+  {
+    "id": 453,
+    "sentence1": "The layout of Davey Glen Park is similar to the Twin Pines Park and other parks in Belmont .",
+    "sentence2": "The Belmont layout is similar to that of Twin Pines Park and other parks in Davey Glen Park .",
+    "label": 0
+  },
+  {
+    "id": 5715,
+    "sentence1": "The tour reached Bangkok in Thailand on 12 July 2008 and on November 22 , 2008 in Shanghai .",
+    "sentence2": "The tour reached July 12 , 2008 in Shanghai and on November 22 , 2008 in Bangkok , Thailand .",
+    "label": 0
+  },
+  {
+    "id": 1246,
+    "sentence1": "This species occurs in the Pacific Ocean from Thailand to Micronesia and from Taiwan to Queensland , Australia .",
+    "sentence2": "This species comes from Thailand to Micronesia and from Taiwan to Queensland , Australia in the Pacific Ocean .",
+    "label": 1
+  },
+  {
+    "id": 187,
+    "sentence1": "The Chilean New Song movement was encouraged in the late 1950s and early 1960s by a renewed interest in traditional Chilean music and folklore .",
+    "sentence2": "The Chilean New Song movement was fired by the renewed interest in traditional Chilean music and folklore in the late 1950s and early 1960s .",
+    "label": 0
+  },
+  {
+    "id": 7637,
+    "sentence1": "In 1950 , Small sold a package of 26 films that he produced to show about his Peerless Television Productions on American television .",
+    "sentence2": "In 1950 , Small produced a package of 26 films that he sold to show on American television through his Peerless Television Productions .",
+    "label": 0
+  },
+  {
+    "id": 7824,
+    "sentence1": "The World Cup started in Reit im Winkl on 9 January 1982 and ended on 13 April 1982 in Kiruna , Sweden .",
+    "sentence2": "The 1981/82 World Cup started in Reit im Winkl , Kiruna , Sweden on 9 January 1982 and finished in Germany on 13 April 1982 .",
+    "label": 0
+  },
+  {
+    "id": 4901,
+    "sentence1": "They were presented in articles in the Wall Street Journal , the Milford Daily News , the Boston Globe and the Boston Herald .",
+    "sentence2": "They were featured in articles in the Milford Daily News , the Wall Street Journal , The Boston Globe and The Boston Herald .",
+    "label": 1
+  },
+  {
+    "id": 4674,
+    "sentence1": "These trees were harvested immediately in order to be built into ships .",
+    "sentence2": "These trees were immediately harvested to be built into ships .",
+    "label": 1
+  },
+  {
+    "id": 7372,
+    "sentence1": "From Bahawalnagar to Karachi and vice versa Delhi used to run trains .",
+    "sentence2": "Trains used to run from Bahawalnagar to Karachi and vice versa via Delhi .",
+    "label": 1
+  },
+  {
+    "id": 6787,
+    "sentence1": "`` Madang '' was built by Evans Deakin at Brisbane , Queensland , commissioned on 10 August 1968 , and launched on 28 November 1968 .",
+    "sentence2": "`` Madang '' was commissioned by Evans Deakin in Brisbane , Queensland , on August 10 , 1968 , and launched on 28 November 1968 .",
+    "label": 1
+  },
+  {
+    "id": 3805,
+    "sentence1": "All five events started the first day and concluded with the final on the last day .",
+    "sentence2": "All five events started on the first day and concluded with the final on the last day .",
+    "label": 1
+  },
+  {
+    "id": 4793,
+    "sentence1": "Marshall Clemens ( 11 August 1798 - 24 March 1847 ) was the father of the author Mark Twain .",
+    "sentence2": "John Marshall Clemens ( August 11 , 1798 -- March 24 , 1847 ) was the father of author Mark Twain .",
+    "label": 1
+  },
+  {
+    "id": 143,
+    "sentence1": "They established several churches and monasteries and founded new centers of Christianity .",
+    "sentence2": "They built new churches and monasteries and established several centers of Christianity .",
+    "label": 0
+  },
+  {
+    "id": 6709,
+    "sentence1": "Jody Breeze , Trae , Lloyd , Rick Ross , DJ Drama , Lil Duval and 8Ball 'MJG make all appearances in the video .",
+    "sentence2": "Jody Breeze , Trae , Lloyd , Rick Ross , DJ Drama , Lil Duval and 8Ball & MJG all make cameo appearances in the video .",
+    "label": 1
+  },
+  {
+    "id": 4196,
+    "sentence1": "Val\u00eancia was founded around the early to mid 2000s and became a registered club later and started playing in official competitions .",
+    "sentence2": "Val\u00eancia was founded around the early 2000s , and later became a registered club and began playing in official competitions .",
+    "label": 1
+  },
+  {
+    "id": 3853,
+    "sentence1": "The painting of the trams on line 1 was decorated with blue swallows by the stylists \u00c9lisabeth Garouste and Mattia Bonetti in white .",
+    "sentence2": "The livery of trams on Line 1 was decorated in white with blue swallows by stylists \u00c9lisabeth Garouste and Mattia Bonetti .",
+    "label": 1
+  },
+  {
+    "id": 5302,
+    "sentence1": "It is licensed in English in North America by Tokyopop , where in five volumes it has been published in two parts by dividing the last volume .",
+    "sentence2": "It is published in English by Tokyopop in North America , where in five volumes it has been licensed in two parts by dividing the last volume .",
+    "label": 0
+  },
+  {
+    "id": 4624,
+    "sentence1": "In 1162 or 1163 , Henry took his third wife , Agnes , the daughter of Count Aubrey of Essex , Lord of Rayleigh .",
+    "sentence2": "In 1162 or 1163 , Henry took as his third wife Agnes , the daughter of Earl Aubrey of Essex , lord of Rayleigh .",
+    "label": 0
+  },
+  {
+    "id": 7609,
+    "sentence1": "Lake Revelstoke Reservoir is a Provincial Park in British Columbia , Canada , on the Martha Creek Provincial Park north of the city of Revelstoke .",
+    "sentence2": "Lake Revelstoke Reservoir is a provincial park in British Columbia , Canada , located on the Martha Creek Provincial Park north of the city of Revelstoke .",
+    "label": 1
+  },
+  {
+    "id": 3736,
+    "sentence1": "It occurs in mountainous areas of Ecuador , Colombia and Venezuela , in humid forests at altitudes between .",
+    "sentence2": "It occurs in mountainous areas of Ecuador , Colombia and Venezuela , in humid forests at altitudes of between .",
+    "label": 1
+  },
+  {
+    "id": 4640,
+    "sentence1": "Notable alumni include Bible Group , Robert Griffin III , Charles Tillman , Juline Smith , Vontez Duff , T.J. Hollowell , Blaine Fox , and Josh Boyce .",
+    "sentence2": "Remarkable alumni include Bible - Group , Robert Griffin III , Charles Tillman , Juline Smith , Vontez Duff , T.J. Hollowell , Blaine Fox , and Josh Boyce .",
+    "label": 1
+  },
+  {
+    "id": 1731,
+    "sentence1": "The military ranks of Tajikistan are the military badges used by the military of Tajikistan .",
+    "sentence2": "The military ranks of Tajikistan are the military badges used by the military of Tajikistan .",
+    "label": 1
+  },
+  {
+    "id": 7785,
+    "sentence1": "The school was taken over in the 1960s by Patrick Kilroy , and his son Charles Kilroy took over the management of Kilroy 's College in 1999 .",
+    "sentence2": "The school was taken over by Patrick Kilroy in the 1960s . His son Charles Kilroy took over running of Kilroy 's College in 1999 .",
+    "label": 1
+  },
+  {
+    "id": 3289,
+    "sentence1": "In 1987 , Multhauf retired and died in 2004 .",
+    "sentence2": "Multhauf retired in 1987 and died in 2004 .",
+    "label": 1
+  },
+  {
+    "id": 2211,
+    "sentence1": "Pedro de Garibay lived for most of his life in the Mexican state of Jalisco , his brother in the state of Michoacan .",
+    "sentence2": "Pedro de Garibay lived for most of his life in the Mexican state of Michoacan and his brother in the state of Jalisco , Mexico .",
+    "label": 0
+  },
+  {
+    "id": 100,
+    "sentence1": "David Spinozza plays the acoustic guitar in the song , Liberty DeVitto plays the drums and Robert Freedman the horn and string orchestration .",
+    "sentence2": "David David Spinozza plays the acoustic guitar in the song , Liberty DeVitto plays the drums and Robert Freedman plays the horn and string orchestration .",
+    "label": 1
+  },
+  {
+    "id": 6339,
+    "sentence1": "17.1 % were of German , 12.4 % Finnish , 10.5 % Norwegian , 9.4 % Italian , 6.4 % Swedish and 5.9 % Irish ancestry .",
+    "sentence2": "17.1 % were German , 12.4 % Finnish , 10.5 % Norwegian , 9.4 % Italian , 6.4 % Swedish and 5.9 % of Irish extraction .",
+    "label": 1
+  },
+  {
+    "id": 1997,
+    "sentence1": "The River Juru\u00e1 ( Rond\u00f4nia ) is a river of the state of Rond\u00f4nia in western Brazil .",
+    "sentence2": "The Rond\u00f4nia ( Juru\u00e1 River ) is a river of Rond\u00f4nia state in western Brazil .",
+    "label": 1
+  },
+  {
+    "id": 1484,
+    "sentence1": "At the same time , a Neapolitan garrison would betray the first man to bribe him .",
+    "sentence2": "At the same time , a Neapolitan garrison would bribe it to the first man , who would betray him .",
+    "label": 0
+  },
+  {
+    "id": 5434,
+    "sentence1": "The girls see Redcoat and follow her to Spencer 's garden and she turns around and we discover that it 's Alison and that she is not dead .",
+    "sentence2": "The girls see Redcoat and follow her to Spencer 's garden and she turns around and we discover that it is Alison and that she is not dead .",
+    "label": 1
+  },
+  {
+    "id": 159,
+    "sentence1": "The Baldwins lived in Washington , D.C. Robert Baldwin died in 1977 , and Helen Baldwin died from the disease of Lou Gehrig on March 14 , 1998 .",
+    "sentence2": "The Baldwins lived in Washington , D.C. Helen Baldwin died in 1977 , and Robert Baldwin died from the disease of Lou Gehrig on March 14 , 1998 .",
+    "label": 0
+  },
+  {
+    "id": 638,
+    "sentence1": "In 1954 she married Reinaldo Zamparelli , lived in Bogot\u00e1 , Colombia and later in Lima , Peru .",
+    "sentence2": "She married Reinaldo Zamparelli in 1954 , living in Bogot\u00e1 , Colombia and later in Lima , Peru .",
+    "label": 1
+  },
+  {
+    "id": 3644,
+    "sentence1": "The above two controls are boolean : they are either active or not .",
+    "sentence2": "The two above controls are active : they are either boolean or not .",
+    "label": 0
+  },
+  {
+    "id": 6357,
+    "sentence1": "Lydia Yeamans was born during a trip from Melbourne to Sydney off the coast of South Australia .",
+    "sentence2": "Lydia Yeamans was born off the coast of South Australia during a journey from Sydney to Melbourne .",
+    "label": 0
+  },
+  {
+    "id": 4568,
+    "sentence1": "On the other hand , if you know that both today 's and yesterday 's balls were green , tomorrow you will be guaranteed to get a red ball .",
+    "sentence2": "On the other hand , if you know that both today and yesterday 's balls were red , then you are guaranteed to get a green ball tomorrow .",
+    "label": 0
+  },
+  {
+    "id": 6387,
+    "sentence1": "Bayern Munich were the second German club to win the Intercontinental Cup , after Borussia Dortmund in 1976 .",
+    "sentence2": "FC Bayern Munich was the second German club to win the Intercontinental Cup after Borussia Dortmund in 1976 .",
+    "label": 1
+  },
+  {
+    "id": 2710,
+    "sentence1": "Instead , Sheena arranged this album with the audio engineer Uni Inoue , Toshiyuki Mori arranged each of the songs recorded and orchestrated the whole `` Yattsuke Shigoto '' .",
+    "sentence2": "Instead , Sheena arranged this album with audio engineer Uni Inoue . Toshiyuki Mori orchestrated each of the recorded songs and arranged the whole `` Yattsuke Shigoto '' .",
+    "label": 0
+  },
+  {
+    "id": 461,
+    "sentence1": "It is provided by Romtelecom ( formerly Telekom ) , INES ( an Internet , IPTV and Internet service provider ) .",
+    "sentence2": "It is provided by Romtelecom ( formerly Telekom ) , INES ( an Internet , IPTV and Internet provider ) .",
+    "label": 1
+  },
+  {
+    "id": 4653,
+    "sentence1": "The park has over 3.5 million lights , and the crystal pedestrian bridge boasts over 75,000 lights alone .",
+    "sentence2": "The park has over 3.5 million lights , and the crystal-clear pedestrian bridge boasts alone 75,000 lights .",
+    "label": 1
+  },
+  {
+    "id": 7549,
+    "sentence1": "The accused then broke into the house and tried unsuccessfully to remove the safe and open it .",
+    "sentence2": "The defendant , then broke into the house and tried unsuccessfully to remove and open the safe .",
+    "label": 1
+  },
+  {
+    "id": 1797,
+    "sentence1": "INPUT is a voluntary organization , supported by conference registration fees , public television organizations , individuals , and various institutions , agencies , and foundations .",
+    "sentence2": "INPUT is a voluntary organization supported by conference fees , public television broadcasting , individuals and various institutions , agencies and foundations .",
+    "label": 1
+  },
+  {
+    "id": 2761,
+    "sentence1": "`` The Househunter '' ( 1999 ) was described as `` gloriously honest '' and `` unashamedly original '' , by British author and critic Julie Myerson .",
+    "sentence2": "`` The Househunter '' ( 1999 ) was described as '' gloriously original `` and '' shamelessly honest `` by the British author and critic Julie Myerson .",
+    "label": 0
+  },
+  {
+    "id": 3386,
+    "sentence1": "She began the practice of grouping the students with the same language problem and teaching them together .",
+    "sentence2": "She began the practice of grouping students with the same speech problem and teaching them together .",
+    "label": 1
+  },
+  {
+    "id": 6908,
+    "sentence1": "Armstrong met Kristin Richard in June 1997 .",
+    "sentence2": "In June of 1997 , Armstrong met Kristin Richard .",
+    "label": 1
+  },
+  {
+    "id": 5852,
+    "sentence1": "Fargo is home to North Dakota State University ( NDSU ) , which has over 14,500 students .",
+    "sentence2": "NDSU ( North Dakota State University ) , which has over 14,500 students , is home to Fargo .",
+    "label": 1
+  },
+  {
+    "id": 3931,
+    "sentence1": "The other company officers were the First Lieutenant Josiah Ralston and the second Lieutenant William M. Conner .",
+    "sentence2": "Lieutenant William M. Conner and lieutenant Josiah Ralston were the other company officers .",
+    "label": 0
+  },
+  {
+    "id": 840,
+    "sentence1": "In ternary group theory , the extended ternary Golay code is sometimes referred to as the finite Golay code .",
+    "sentence2": "In ternary group theory , the expanded ternary golay code is sometimes referred to as the finite golay code .",
+    "label": 1
+  },
+  {
+    "id": 3237,
+    "sentence1": "The first was Mary Rodman in 1818 , the second , Charles William in 1820 , and Sarah Lindley finally in 1822 .",
+    "sentence2": "The first was Sarah Lindley in 1818 , the second in 1820 Charles William and finally Mary Rodman in 1822 .",
+    "label": 0
+  },
+  {
+    "id": 2457,
+    "sentence1": "The Nokasippi River , the Mississippi River and the Little Nokasippi River are all in the area .",
+    "sentence2": "The Mississippi River , the Nokasippi River and the Little Nokasippi River are all in the area .",
+    "label": 1
+  },
+  {
+    "id": 5607,
+    "sentence1": "In the theory of finite groups , the extended ternary golay code is sometimes referred to as ternary golay code .",
+    "sentence2": "In ternary group theory , the expanded ternary golay code is sometimes referred to as the finite golay code .",
+    "label": 0
+  },
+  {
+    "id": 5284,
+    "sentence1": "Thomas Henry Fitzpatrick ( 1825 -- 1900 ) , and his colleague Robert Clark , were the first English Church Mission Society ( CMS ) missionaries in the Punjab .",
+    "sentence2": "Thomas Thomas Fitzpatrick ( 1825 - 1900 ) and his colleague Robert Clark were the first missionaries of the English Church Mission Society ( CMS ) in Punjab .",
+    "label": 1
+  },
+  {
+    "id": 1228,
+    "sentence1": "It also had undertaken a tree planting scheme in Orroroo , Pekina , Morchard , Yatina and Black Rock .",
+    "sentence2": "It had also undertaken a tree planting scheme at Morchard , Pekina , Orroroo , Yatina and Black Rock .",
+    "label": 1
+  },
+  {
+    "id": 7241,
+    "sentence1": "He was joint secretary in 1753 and became Secretary in 1758 , until May 1776 .",
+    "sentence2": "He was joint secretary in 1753 and became secretary in 1758 , remaining until May 1776 .",
+    "label": 1
+  },
+  {
+    "id": 5419,
+    "sentence1": "Winifred died in Sydney in 1986 at his home in Miami , which he survived in 1973 from Winnie , who later returned to Australia .",
+    "sentence2": "He died at his home in Miami in 1973 survived by Winifred who later returned to Australia . Winnie died in 1986 in Sydney .",
+    "label": 0
+  },
+  {
+    "id": 4924,
+    "sentence1": "Five other cases have been diagnosed in Italy , in Brazil , two in Germany and in Poland , and another case was reported in 2010 .",
+    "sentence2": "Five other cases have been diagnosed , in Brazil , in Italy , two in Germany and in Poland . An additional case was reported in 2010 .",
+    "label": 1
+  },
+  {
+    "id": 2152,
+    "sentence1": "Lamas is the capital of the San Mart\u00edn region , located in the province of Lamas in northern Peru .",
+    "sentence2": "Lamas is the capital of the Lamas Province , situated in the San Mart\u00edn Region of northern Peru .",
+    "label": 0
+  },
+  {
+    "id": 375,
+    "sentence1": "She was born in Dorchester in 1740 when John Fulton married Bradlee in 1762 and moved to Medford .",
+    "sentence2": "She was born in 1740 as John Fulton in Dorchester , married Sarah Bradlee in 1762 and moved to Medford .",
+    "label": 1
+  },
+  {
+    "id": 1392,
+    "sentence1": "Briscoe Mountain Road comes from the right and becomes a Sunset Road .",
+    "sentence2": "The Sunset Sunset Road comes from right and becomes Briscoe Mountain Road .",
+    "label": 0
+  },
+  {
+    "id": 5605,
+    "sentence1": "Eclectofusus dedonderi is a species of sea snail , a true gastropod mollusk in the family Buccinidae , the marine whelks .",
+    "sentence2": "Eclectofusus dedonderi is a species of sea snail , a marine gastropod mollusk in the Buccinidae family , the true white horn scrolls .",
+    "label": 0
+  },
+  {
+    "id": 5511,
+    "sentence1": "King Kong : Jean - Luc Ponty is the music by Frank Zappa ( or simply King Kong ) plays an album of French .",
+    "sentence2": "King Kong : Jean-Luc Ponty is the Music of Frank Zappa ( or simply King Kong ) Plays an album by French .",
+    "label": 1
+  },
+  {
+    "id": 7593,
+    "sentence1": "New York is a former village in Ulster County , New York , USA within the Catskill Park and Catskill Mountains .",
+    "sentence2": "Seager , Catskill Park is a former village in Ulster County , New York , U.S.A. within New York and the Catskill Mountains .",
+    "label": 0
+  },
+  {
+    "id": 7511,
+    "sentence1": "Parmelee studied under Nathaniel Jocelyn of Hartford beginning in 1872 and the following year with Henry Bryant in New Haven .",
+    "sentence2": "In 1872 , Parmelee studied with Nathaniel Jocelyn of Hartford and the following year with Henry Bryant in New Haven .",
+    "label": 1
+  },
+  {
+    "id": 85,
+    "sentence1": "Between Langensteinbach and the newly created Schie\u00dfh\u00fctten\u00e4cker railway station , a short double track section was also built in 2011 .",
+    "sentence2": "In 2011 , a short double track section was also created between Langensteinbach and the newly built station of Schie\u00dfh\u00fctten\u00e4cker .",
+    "label": 1
+  },
+  {
+    "id": 1505,
+    "sentence1": "A strategy for Eloise is `` uniform '' if , whenever formula _ 114 , formula _ 130 ; for Abelard , if formula _ 116 implies formula _ 130 .",
+    "sentence2": "A strategy for Eloise implies '' uniform `` if always Formula 114 , Formula 130 , if Abelard is Formula 116 Formula 130 .",
+    "label": 0
+  },
+  {
+    "id": 729,
+    "sentence1": "The Soviet Union was officially neutral until June 1941 in Europe , and until August 1945 in Asia , when it attacked Japan in cooperation with the U.S .",
+    "sentence2": "The Soviet Union was officially neutral in Europe until June 1941 , and Asia until August 1945 , when it attacked Japan in collaboration with the US .",
+    "label": 1
+  },
+  {
+    "id": 3215,
+    "sentence1": "It has been awarded to civilian medical staff , Qantas crews , military personnel and embassy personnel .",
+    "sentence2": "It has been awarded to military personnel , Qantas crews , civilian medical personnel and embassy personnel .",
+    "label": 1
+  },
+  {
+    "id": 3662,
+    "sentence1": "Wilbur was born in New York City March 1 , 1921 , and grew up in North Caldwell , New Jersey .",
+    "sentence2": "He was born on March 1 , 1921 in New York City , and grew up in North Caldwell , New Jersey .",
+    "label": 1
+  },
+  {
+    "id": 1761,
+    "sentence1": "Alexander Peya and Bj\u00f6rn Phau won against Andrei Pavel and Alexander Waske in the Final 6 : 4 , 6 : 2 .",
+    "sentence2": "Andrei Pavel and Alexander Waske won in the final 6 -- 4 , 6 -- 2 , against Alexander Peya and Bj\u00f6rn Phau .",
+    "label": 0
+  },
+  {
+    "id": 6194,
+    "sentence1": "The leaves are needle-like and have primary stomatal bands abaxial ( below the phloem vessels ) only .",
+    "sentence2": "The leaves are needle-like and have primary stomatal bands only abaxial ( below the phloemetal vessels ) .",
+    "label": 1
+  },
+  {
+    "id": 1993,
+    "sentence1": "These points are extreme , see also uninhabited communities of Canada for inhabited places .",
+    "sentence2": "Many of these points are uninhabited , see also the extreme communities of Canada for inhabited places .",
+    "label": 0
+  },
+  {
+    "id": 3161,
+    "sentence1": "Taupaki is a locality in the Rodney District , which is a part of the Auckland Region in New Zealand .",
+    "sentence2": "Taupaki is a place in the Rodney District , which is part of the Auckland region in New Zealand .",
+    "label": 1
+  },
+  {
+    "id": 1954,
+    "sentence1": "Charles Gordon 's son was the soldier and deputy Colonel John Gordon ( c.1776 -- 1858 ) .",
+    "sentence2": "Charles Gordon 's son was the soldier and MP Colonel John Gordon ( c.1776 -- 1858 ) .",
+    "label": 1
+  },
+  {
+    "id": 3596,
+    "sentence1": "The River Comanca is a tributary of the Redea River in Romania .",
+    "sentence2": "The Comanca River is a tributary of the Redea River in Romania .",
+    "label": 1
+  },
+  {
+    "id": 2844,
+    "sentence1": "Since then Danny Brown has worked with prominent music figures and has published with chance the rapper , FKA Twigs and Lucki songs .",
+    "sentence2": "Danny Brown has worked with prominent music figures since then , releasing songs with Chance the Rapper , FKA Twigs , and Lucki .",
+    "label": 1
+  },
+  {
+    "id": 271,
+    "sentence1": "A singular conspiracy ( 1974 ) by Barry Perowne is a fictional treatment of the unconsidered period in Edgar Allan Poe 's life from January to May 1844 .",
+    "sentence2": "A Singular Conspiracy ( 1974 ) by Edgar Allan Poe is a fictional treatment of the unaccounted period in Barry Perowne 's life from January to May 1844 .",
+    "label": 0
+  },
+  {
+    "id": 203,
+    "sentence1": "However , successful `` rapid or complex parts must be '' planned by `` the organist '' and `` carefully choreographed if they are to be pedaled '' .",
+    "sentence2": "However , quick or complex pedal parts must be `` choreographed '' and `` carefully planned by the organist if they are to be successful '' .",
+    "label": 0
+  },
+  {
+    "id": 1912,
+    "sentence1": "The Frasin River is a tributary of the Bistra Mare River in Romania .",
+    "sentence2": "The Frasin River is a tributary of the River Bistra Mare in Romania .",
+    "label": 1
+  },
+  {
+    "id": 2248,
+    "sentence1": "The emerging massless Dirac equation was first pointed out by Semenoff , DiVincenzo and Mele .",
+    "sentence2": "The emergent massless Dirac equation was first pointed out by Semenoff , DiVincenzo and Mele .",
+    "label": 1
+  },
+  {
+    "id": 4499,
+    "sentence1": "Pierre Barbizet ( 20 September 1922 in Arica , Chile -- 19 January 1990 in Marseille ) was a French pianist .",
+    "sentence2": "Pierre Barbizet ( September 20 , 1922 in Arica , Chile , January 19 , 1990 ) was a French pianist .",
+    "label": 1
+  },
+  {
+    "id": 6835,
+    "sentence1": "Tom Gullikson defeated Tim Gullikson , 4 -- 6 , 6 -- 2 , 7 -- 6",
+    "sentence2": "Tim Gullikson defeated Tom Gullikson , 4 -- 6 , 6 - - 2 , 7 -- 6",
+    "label": 0
+  },
+  {
+    "id": 1869,
+    "sentence1": "Paulena Carter was the pianist , and Ben Gage was a singer and the announcer .",
+    "sentence2": "Pianist was Paulena Carter , and Ben Gage was the singer and announcer .",
+    "label": 1
+  },
+  {
+    "id": 7069,
+    "sentence1": "Located in the Sacramento Valley , the 13th District Agricultural Association better known as the Yuba -- Sutter Fair is long on history and tradition .",
+    "sentence2": "Situated in the Sacramento Valley , the 13th district is agricultural association , better known as Yuba -- Sutter Fair , long history and tradition .",
+    "label": 1
+  },
+  {
+    "id": 3375,
+    "sentence1": "He was born on March 1 , 1921 in New York City , and grew up in North Caldwell , New Jersey .",
+    "sentence2": "Wilbur was born on 1 March 1921 in North Caldwell , New Jersey and grew up in New York City .",
+    "label": 0
+  },
+  {
+    "id": 1992,
+    "sentence1": "He was taken under the protective wing of then Frankie Donner , now Frankie Brady .",
+    "sentence2": "He was taken under the protective wing of Frankie Donner , now Frankie Brady .",
+    "label": 1
+  },
+  {
+    "id": 3863,
+    "sentence1": "In November 2014 Lisa Moore was appointed editor-in-chief of `` National Wildlife '' . She replaced Mark Wexler in the post .",
+    "sentence2": "In November 2014 , Lisa Moore was appointed editor-in-chief of `` National Wildlife '' and replaced Mark Wexler in the post .",
+    "label": 1
+  },
+  {
+    "id": 1861,
+    "sentence1": "There are also the other `` Nesoryzomys '' , '' Nesoryzomys indefessus '' , known from Santa Cruz , and other species of the genus survive on different islands .",
+    "sentence2": "Even the extinct `` Nesoryzomys '' , '' Nesoryzomys indefessus '' , known from Santa Cruz , are different there , other species of the genus survive on other islands .",
+    "label": 0
+  },
+  {
+    "id": 5089,
+    "sentence1": "Grand Lake is connected by a natural channel to the short Shadow Mountain Lake .",
+    "sentence2": "The Grand Grand Lake is connected to the short Shadow Mountain Lake by a natural channel .",
+    "label": 1
+  },
+  {
+    "id": 7606,
+    "sentence1": "An 1880 edition translated by Peter Christie and revised and edited by Frederick Crombie is available online .",
+    "sentence2": "An issue of 1880 , translated by Frederick Crombie and revised and edited by Peter Christie , is available online .",
+    "label": 0
+  },
+  {
+    "id": 2455,
+    "sentence1": "A genealogical descent is a royal line of descent from a past or present monarch .",
+    "sentence2": "A royal descent is a genealogical descent of a past or present monarch .",
+    "label": 0
+  },
+  {
+    "id": 4457,
+    "sentence1": "The 1990 South Australian National Football League season was the 110th season of the top-level Australian rules football competition in South Australia .",
+    "sentence2": "The 1990 South Australian National Football League season was the 110th season of the Australian - top rules football - competition in southern Australia .",
+    "label": 0
+  },
+  {
+    "id": 7720,
+    "sentence1": "Peyton is later seen on the phone with Larry , her adoptive father .",
+    "sentence2": "Larry was later seen with Peyton , her adoptive father , on the phone .",
+    "label": 0
+  },
+  {
+    "id": 7798,
+    "sentence1": "He studied violin with Andr\u00e9 Gedalge , harmony with Martin Pierre Marsick , and composition with Jules Massenet and Gabriel Faur\u00e9 .",
+    "sentence2": "He studied violin with Martin Pierre Marsick , Harmonie with Andr\u00e9 Gedalge and composition with Jules Massenet and Gabriel Faur\u00e9 .",
+    "label": 0
+  },
+  {
+    "id": 3807,
+    "sentence1": "In 1933 , Ahlfors published a short proof of what is now called the `` Denjoy -- Carleman '' theorem .",
+    "sentence2": "In 1933 , Carleman published a short proof of what Denjoy -- Carleman -- Ahlfors Theorem is called today .",
+    "label": 0
+  },
+  {
+    "id": 4014,
+    "sentence1": "Janet Scott was born James Alexander Hanson , the second son of James Trickett Hanson ( a Danish immigrant ) and Jim Marchbank .",
+    "sentence2": "Janet Scott was born on James Alexander Hanson , the second son of James Trickett Hanson ( a Danish immigrant ) and Jim Marchbank .",
+    "label": 1
+  },
+  {
+    "id": 2454,
+    "sentence1": "The Briscoe Mountain Road comes from right and becomes Sunset Road .",
+    "sentence2": "Sunset Road comes in from the right and becomes Briscoe Mountain Road .",
+    "label": 0
+  },
+  {
+    "id": 4916,
+    "sentence1": "On June 6 , 2015 , Dan Boetsch faced the Main Event at the UFC Fight Night 68 .",
+    "sentence2": "Boetsch faced Dan Henderson on June 6 , 2015 in the main event at UFC Fight Night 68 .",
+    "label": 0
+  },
+  {
+    "id": 830,
+    "sentence1": "Winkleigh is a small municipality and civil village in Devon , England .",
+    "sentence2": "Winkleigh is a civil parish and small village in Devon , England .",
+    "label": 0
+  },
+  {
+    "id": 6159,
+    "sentence1": "Larry was later seen on the phone with her adoptive father , Peyton .",
+    "sentence2": "Larry is later seen on the phone with Peyton , her adoptive father .",
+    "label": 1
+  },
+  {
+    "id": 1063,
+    "sentence1": "Denise Foster is a survivor of an attack by Sanchez when she was 17 years old , near railroad tracks in Buffalo , New York .",
+    "sentence2": "Sanchez is a survivor of an attack by Denise Foster when she was 17 years old , near the railway tracks in Buffalo , New York .",
+    "label": 0
+  },
+  {
+    "id": 1882,
+    "sentence1": "The death of Mao Zedong in 1976 , however , brought about economic reform in the PRC , which led to the expected Chinese investment in the Japanese economy .",
+    "sentence2": "However , the death of Mao Zedong in 1976 brought economic reform to the PRC , which led to the expected Chinese investment in the Japanese economy .",
+    "label": 1
+  },
+  {
+    "id": 1571,
+    "sentence1": "An edited version of the song was published by Jerry Wexler in 1969 as a single on the Atlantic label , produced by Cher .",
+    "sentence2": "An edited version of the song was published in 1969 as a single at the Atlantic label by Cher , produced by Jerry Wexler .",
+    "label": 0
+  },
+  {
+    "id": 4628,
+    "sentence1": "An award-winning office building of Nonda Katsalidis was named next door in 1991 and built the Argus Centre .",
+    "sentence2": "In 1991 , an award-winning office building designed by Nonda Katsalidis was built next door and named the Argus Centre .",
+    "label": 0
+  },
+  {
+    "id": 2983,
+    "sentence1": "Simon Willard married Hannah Willard on November 29 , 1776 .",
+    "sentence2": "Simon Willard married Hannah Willard on 29 November 1776 .",
+    "label": 1
+  },
+  {
+    "id": 6054,
+    "sentence1": "At the Sony Ericsson Open in 2010 he defeated Richard Gasquet and in 2007 the title and second seed Novak Djokovic .",
+    "sentence2": "At the Sony Ericsson Open 2010 he defeated Novak Djokovic and in 2007 the title and second seed of Richard Gasquet .",
+    "label": 0
+  },
+  {
+    "id": 6632,
+    "sentence1": "Jenkins kills Tidd instead when Tidd protects Said , and is thrown into solitary confinement .",
+    "sentence2": "Instead , Jenkins kills Tidd when Tidd Said is protected and thrown into solitary confinement .",
+    "label": 1
+  },
+  {
+    "id": 7732,
+    "sentence1": "Kironde Katiti Kironde 's daughter was the first African - American covergirl of a women 's magazine .",
+    "sentence2": "Kironde 's daughter Katiti Kironde was the first African-American covergirl of a women 's magazine .",
+    "label": 1
+  },
+  {
+    "id": 3231,
+    "sentence1": "The first formal description of the American green fink was given in 1926 by the Vietnamese ornithologist Jean Th\u00e9odore Delacour under the binomial name of `` Hypacanthis monguilloti '' .",
+    "sentence2": "The first formal description of the Vietnamese green fink was created in 1926 by the American ornithologist Jean Th\u00e9odore Delacour under the binomial name of `` Hypacanthis monguilloti '' .",
+    "label": 0
+  },
+  {
+    "id": 5964,
+    "sentence1": "Kevin Johnson brought together a group led by Vivek Ranadive to retain the team in Sacramento .",
+    "sentence2": "Vivek Ranadive brought together a group managed by Kevin Johnson to keep the team in Sacramento .",
+    "label": 0
+  },
+  {
+    "id": 7644,
+    "sentence1": "He was born on October 23 , 1806 in New York , East Broadway .",
+    "sentence2": "He was born in New York City in East Broadway on October 23 , 1806 .",
+    "label": 1
+  },
+  {
+    "id": 6064,
+    "sentence1": "The BHC is a member of the International Economic History Association and is an associated organization of the American Historical Association and H-Net .",
+    "sentence2": "The BHC is a member of the American Historical Association and is an affiliated organization of the International Economic History Association and of H-Net .",
+    "label": 0
+  },
+  {
+    "id": 4805,
+    "sentence1": "The Spanish dollar was evaluated at 4 shillings and 4 pence , and British silver coins were imported .",
+    "sentence2": "The Spanish dollar was valued at 4 shillings and 4 pence and British silver coins were imported .",
+    "label": 1
+  },
+  {
+    "id": 963,
+    "sentence1": "Holodecks can also be used to encourage students to build a scene or to even describe a scene .",
+    "sentence2": "Holodecks can also be used to encourage or even describe students to build a scene .",
+    "label": 1
+  },
+  {
+    "id": 7876,
+    "sentence1": "Christine Mikolajuk and Greta Levy were Regional , Provincial and National Bilingual Debating Champions in 2002 and 2004 , respectively .",
+    "sentence2": "Christine Mikolajuk and Greta Levy were in 2002 and 2004 regional , provincial and national bilingual debating champions .",
+    "label": 1
+  },
+  {
+    "id": 3761,
+    "sentence1": "The three Iranian officials in the negotiations with the Kurdish leaders have returned freely to Iran .",
+    "sentence2": "The three Iranian representatives in the negotiations with the Kurdish leaders returned to Iran freely .",
+    "label": 1
+  },
+  {
+    "id": 6494,
+    "sentence1": "The Roman Catholic Diocese of Carabayllo is a diocese located in the city of Carabayllo in the Ecclesiastical province of Lima in Peru .",
+    "sentence2": "The Roman - Catholic diocese of Carabayllo is a diocese in the city of Carabayllo in the ecclesiastical province of Peru in Lima .",
+    "label": 0
+  },
+  {
+    "id": 4057,
+    "sentence1": "The first oral consultations between the Soviet embassy and the Norwegian government took place in November 1964 .",
+    "sentence2": "In November 1964 , the first oral consultations took place between the Norwegian Embassy and the Soviet Government .",
+    "label": 0
+  },
+  {
+    "id": 1445,
+    "sentence1": "When the police entered , they refused to kick the CORE group out .",
+    "sentence2": "When the police refused , they entered to throw out the CORE group .",
+    "label": 0
+  },
+  {
+    "id": 630,
+    "sentence1": "Joan Milke Flores was inspiring and a friend of Nikki Hornsby to this day .",
+    "sentence2": "Nikki Hornsby was inspirational and to this day a friend of Joan Milke Flores .",
+    "label": 0
+  },
+  {
+    "id": 793,
+    "sentence1": "Rededi , Rededia , Rededya , or Ridada ( died in 1022 ) was a legendary leader of the Kassogians , a Circassian tribe from the North Caucasus .",
+    "sentence2": "Rededi , Rededia , Kassogians or Ridada ( died in 1022 ) was a legendary leader of the Rededya , a Circassian tribe from the North Caucasus .",
+    "label": 0
+  },
+  {
+    "id": 785,
+    "sentence1": "Lillian `` Lilly '' Truscott ( Emily Osment ) is the best friend of Miley Stewart and girlfriend of Oliver Oken on seasons 3 and 4 .",
+    "sentence2": "Lillian `` Lilly '' Truscott ( Emily Osment ) is the best friend of Miley Stewart and girlfriend to Oliver Oken on seasons 3 and 4 .",
+    "label": 1
+  },
+  {
+    "id": 4333,
+    "sentence1": "It connects Kumarakom and Cochin to the South and Quilon to the North .",
+    "sentence2": "It links Kumarakom and Cochin to the south and Quilon to the north .",
+    "label": 1
+  },
+  {
+    "id": 4285,
+    "sentence1": "Will and Dani sleep together but he returns to Gypsy and supports her after she is raped by Sam Atwell ( Kane Phillips ) .",
+    "sentence2": "Will and Dani sleep together , but he returns to Gypsy and supports her after being raped by Sam Atwell ( Kane Phillips ) .",
+    "label": 1
+  },
+  {
+    "id": 1264,
+    "sentence1": "Originally named `` Brownsville '' , it was forced to change its name because that name was used for a city in Linn County .",
+    "sentence2": "Originally named `` Linn County '' , it was forced to change its name because that name was being used for a city in Brownsville .",
+    "label": 0
+  },
+  {
+    "id": 2112,
+    "sentence1": "Kim Newman called it a `` cold but smart , subversive debut '' for `` Empire '' .",
+    "sentence2": "Writing for `` Empire '' , Kim Newman called it `` a smart , subversive but rather cold debut '' .",
+    "label": 0
+  },
+  {
+    "id": 5060,
+    "sentence1": "It was founded in 1982 by Hilton Kramer , former art critic for `` The New York Times '' , and Samuel Lipman , a pianist and music critic .",
+    "sentence2": "It was founded in 1982 by Hilton Kramer , a former art critic for `` The New York Times '' , and Samuel Lipman , pianist and music critic .",
+    "label": 1
+  },
+  {
+    "id": 1913,
+    "sentence1": "Four times between 1777 and 1860 , bells were mentioned , and three new ones were consecrated in 1861 .",
+    "sentence2": "Between 1777 and 1860 , four bells were consecrated , and in 1861 three new bells were mentioned .",
+    "label": 0
+  },
+  {
+    "id": 4342,
+    "sentence1": "Wallace was born in Church Hill , Maryland and died in Haverford , Pennsylvania .",
+    "sentence2": "Wallace was born in Church Hill , Maryland . He died in Haverford , Pennsylvania .",
+    "label": 1
+  },
+  {
+    "id": 7717,
+    "sentence1": "Where is invariant mass and invariant energy equal , the squared mass is still stable and the particle can be positive .",
+    "sentence2": "Where is invariant mass and invariant energy the same , the squared mass is still positive and the particle can be stable .",
+    "label": 0
+  },
+  {
+    "id": 1699,
+    "sentence1": "This work was later taken to the Louvre by Napoleon and restored to Florence in 1815 .",
+    "sentence2": "This work was afterwards restored by Napoleon to the Louvre , and was taken to Florence in 1815 .",
+    "label": 0
+  },
+  {
+    "id": 6186,
+    "sentence1": "Less than a year after his marriage , Charlemagne repudiated Desiderata and married a 13-year-old Swabian named Hildegard .",
+    "sentence2": "Charlemagne rejected Desiderata less than a year after his marriage and married a 13-year-old Swabian named Hildegard .",
+    "label": 1
+  },
+  {
+    "id": 1811,
+    "sentence1": "A new system Of CCE is also implemented in the school for a comprehensive and a continuous evaluation of students .",
+    "sentence2": "A new system of CCE is also implemented at school for a continuous and comprehensive evaluation of the students .",
+    "label": 1
+  },
+  {
+    "id": 832,
+    "sentence1": "The defendant then broke into the house and tried unsuccessfully to remove and open the vault .",
+    "sentence2": "The defendant , then broke into the house and tried unsuccessfully to remove and open the safe .",
+    "label": 1
+  },
+  {
+    "id": 4236,
+    "sentence1": "The company continued to grow internationally and began subsidiaries in Argentina in 1994 and in 1996 in Brazil .",
+    "sentence2": "The company continued to grow internationally and began subsidiaries in 1994 in Brazil and in Argentina in 1996 .",
+    "label": 0
+  },
+  {
+    "id": 7232,
+    "sentence1": "New Jackson Township , Putnam County is an unincorporated community in Maysville , in the U.S. state of Indiana .",
+    "sentence2": "New Maysville is an unlawful community in Jackson Township , Putnam County , in the U.S. state of Indiana .",
+    "label": 0
+  },
+  {
+    "id": 4948,
+    "sentence1": "In the second round Red Star Belgrade was eliminated from the competition by UTA ( 0-3 , 1-3 ) .",
+    "sentence2": "In the second round , Red Star Belgrade ( 0-3 , 1-3 ) UTA was eliminated from the competition .",
+    "label": 0
+  },
+  {
+    "id": 3401,
+    "sentence1": "The French colonised Martinique ( 1635 ) , the Guadeloupe archipelago ( 1635 ) , and St. Barths ( 1648 ) .",
+    "sentence2": "The French settled Martinique ( 1635 ) , the Guadeloupe archipelago ( 1635 ) and St. Barths ( 1648 ) .",
+    "label": 1
+  },
+  {
+    "id": 6892,
+    "sentence1": "She then moved to San Diego , California where she attended The Design Institute of California .",
+    "sentence2": "Then she moved to California , where she attended the Design Institute of San Diego , California .",
+    "label": 0
+  },
+  {
+    "id": 2703,
+    "sentence1": "Groener , however , refused to believe that his old friend had turned on him , and refused to fire Schleicher .",
+    "sentence2": "Schleicher , however , refused to believe that his old friend had switched on , and refused to fire Groener .",
+    "label": 0
+  },
+  {
+    "id": 4529,
+    "sentence1": "The vault of the main ship fell , the tower was destroyed and the bells were burned .",
+    "sentence2": "The vault of the main ship fell , the tower was destroyed and the bells were burnt .",
+    "label": 1
+  },
+  {
+    "id": 2962,
+    "sentence1": "In the second round , UTA was eliminated by Red Star Belgrade ( 0-3 , 1-3 ) from the competition .",
+    "sentence2": "In the second round Red Star Belgrade was eliminated from the competition by UTA ( 0-3 , 1-3 ) .",
+    "label": 0
+  },
+  {
+    "id": 1176,
+    "sentence1": "Stony Brook State Park is a state park in Steuben County , New York , south of Dansville on New York State Route 36 .",
+    "sentence2": "Dansville is a state park in Steuben County , New York , south of Stony Brook State Park on New York State Route 36 .",
+    "label": 0
+  },
+  {
+    "id": 2686,
+    "sentence1": "Imperial Tobacco Canada has no relationship to British American Tobacco plc . Imperial Tobacco Canada is the Canadian subsidiary of Imperial Tobacco Group .",
+    "sentence2": "Imperial Tobacco Canada has no relation with British American Tobacco plc Imperial Tobacco Canada is the Canadian subsidiary of Imperial Tobacco Group .",
+    "label": 1
+  },
+  {
+    "id": 836,
+    "sentence1": "Pierre Pierre Francois Tardieu was born in Paris around 1711 , the son of Jean Tardieu .",
+    "sentence2": "Pierre Francois Tardieu was born around 1711 in Paris , son of Jean Tardieu .",
+    "label": 1
+  },
+  {
+    "id": 784,
+    "sentence1": "It is written by Static Major and Timothy Mosley , and produced by Timbaland .",
+    "sentence2": "She was written by Timbaland and produced by Static Major and Timothy Mosley .",
+    "label": 0
+  },
+  {
+    "id": 5318,
+    "sentence1": "The most surviving Latin literature is classical Latin from the 1st century BC to 2nd century AD .",
+    "sentence2": "Most of the surviving Latin literature is classical Latin , from the 2nd century BC to 1st century AD .",
+    "label": 0
+  },
+  {
+    "id": 5490,
+    "sentence1": "When the memory is used -- old videos are usually deleted automatically to save space .",
+    "sentence2": "When the memory is deleted , old videos are usually automatically used to save space .",
+    "label": 0
+  },
+  {
+    "id": 471,
+    "sentence1": "It was named after Malaysia 's former prime minister , Tun Hussein Onn .",
+    "sentence2": "It was named after Malaysia 's third prime minister , Tun Hussein Onn .",
+    "label": 0
+  },
+  {
+    "id": 4877,
+    "sentence1": "1 BFTS trained students from the Australian Army and the Air Arm fleet of the Royal Australian Navy .",
+    "sentence2": "1 BFTS trained students from the Australian Army and the Royal Australian Navy 's Fleet Air Arm .",
+    "label": 1
+  },
+  {
+    "id": 665,
+    "sentence1": "It was held in 2015 and 2016 in Wisconsin and will return to Des Moines in 2017 .",
+    "sentence2": "It was held in Des Moines in 2015 and 2016 and will return to Wisconsin in 2017 .",
+    "label": 0
+  },
+  {
+    "id": 3202,
+    "sentence1": "It was designed by local engineer Joseph H. Howe and designed by local builder Martin Johnson .",
+    "sentence2": "It was designed by the local engineer Joseph H. Howe and constructed by the local builder Martin Johnson .",
+    "label": 0
+  },
+  {
+    "id": 7820,
+    "sentence1": "Hannah Willard married Simon Willard on 29 November 1776 .",
+    "sentence2": "Simon Willard married Hannah Willard on November 29 , 1776 .",
+    "label": 1
+  },
+  {
+    "id": 434,
+    "sentence1": "Writing , playing and recording music was resumed in 2009 for personal reasons and stopped in 2015 .",
+    "sentence2": "In 2009 , Beck Becker stopped writing , playing and recording music for personal reasons and continued in 2015 .",
+    "label": 0
+  },
+  {
+    "id": 5233,
+    "sentence1": "The NRA has referred to the leader of the NAGR , Al Sharpton , as '' the Dudley Brown of the gun movement `` .",
+    "sentence2": "The NRA has referred to NAGR leader Dudley Brown as `` the Al Sharpton of the gun movement . ''",
+    "label": 0
+  },
+  {
+    "id": 5836,
+    "sentence1": "Right On Brother is the fourth album by guitarist Boogaloo Joe Jones which was released in 1970 and recorded on the Prestige label .",
+    "sentence2": "Right On Brother is the fourth album by guitarist Boogaloo Joe Jones , which was recorded on the Prestige label in 1970 .",
+    "label": 1
+  },
+  {
+    "id": 5500,
+    "sentence1": "Graham was Member of Parliament ( MP ) for Herefordshire from 1830 to 1832 , for Grantham from 1852 to 1857 , and for Dunbartonshire from 1858 to 1865 .",
+    "sentence2": "From 1830 to 1832 , he was a Member of the Parliament for Dunbartonshire , for Grantham from 1852 to 1857 , and for Herefordshire from 1858 to 1865 .",
+    "label": 0
+  },
+  {
+    "id": 4052,
+    "sentence1": "On 14 December 2009 , Cedarville became part of the Elkhorn City .",
+    "sentence2": "On December 14 , 2009 , Cedarville became a part of Elkhorn City .",
+    "label": 1
+  },
+  {
+    "id": 3539,
+    "sentence1": "Neural networks where then able to identify the key patterns and consequently identify the customers that were most likely to repeat purchase .",
+    "sentence2": "Neural networks were then able to identify key patterns and consequently identify the customers who are most likely to repeat the purchase .",
+    "label": 1
+  },
+  {
+    "id": 3126,
+    "sentence1": "A strategy for Eloise is '' uniform `` if always Formula 114 , Formula 130 , if Abelard implies Formula 116 Formula 130 .",
+    "sentence2": "A strategy for Eloise implies `` uniform '' if , whenever formula _ 114 , formula _ 130 ; for Abelard , if formula _ 116 is formula _ 130 .",
+    "label": 1
+  },
+  {
+    "id": 4596,
+    "sentence1": "Although Huggins hoped to be selected as Ned Hanlon 's successor as Cincinnati 's manager after the 1907 season , the Reds instead went with John Ganzel .",
+    "sentence2": "Although Huggins hoped to be elected as Cincinnati 's manager after the 1907 season as the successor of Ned Hanlon , the reds went with John Ganzel instead .",
+    "label": 1
+  },
+  {
+    "id": 7939,
+    "sentence1": "The new railway was used to carry ore from Moanda to the port of Owendo near Libreville .",
+    "sentence2": "The new railway was used to transport ore from Moanda to the port of Owendo near Libreville .",
+    "label": 1
+  },
+  {
+    "id": 7854,
+    "sentence1": "17.1 % were of German , 12.4 % Finnish , 10.5 % Norwegian , 9.4 % Italian , 6.4 % Swedish and 5.9 % Irish ancestry .",
+    "sentence2": "17.1 % were German , 12.4 % Finnish , 10.5 % Norwegian , 9.4 % Italian , 6.4 % Irish and 5.9 % of Swedish descent .",
+    "label": 0
+  },
+  {
+    "id": 2432,
+    "sentence1": "Raubenheimer is regarded as a car enthusiast and has remained in South Africa the `` father of the Mini Marcos .",
+    "sentence2": "Raubenheimer is considered a car enthusiast and has remained the `` father '' of the Mini Marcos in South Africa .",
+    "label": 1
+  },
+  {
+    "id": 2150,
+    "sentence1": "His published works contain a number of sermons written in `` Old Yet Ever New '' ( 1904 ) and `` Dayspring From On High '' ( 1907 ) .",
+    "sentence2": "His written works include a number of sermons published in `` Old Yet Ever New '' ( 1904 ) and `` Dayspring From On High '' ( 1907 ) .",
+    "label": 0
+  },
+  {
+    "id": 4467,
+    "sentence1": "The school was taken over by Patrick Kilroy in the 1960s . His son Charles Kilroy took over running of Kilroy 's College in 1999 .",
+    "sentence2": "The school was taken over by Charles Kilroy in the 1960s , and in 1999 his son Patrick Kilroy took over the management of Kilroy 's College .",
+    "label": 0
+  },
+  {
+    "id": 6074,
+    "sentence1": "Parables is an oratorio by Robert Aldrige to a libretto by Herschel Garfein .",
+    "sentence2": "Parables is an oratorio by Herschel Garfein according to a libretto by Robert Aldrige .",
+    "label": 0
+  },
+  {
+    "id": 4048,
+    "sentence1": "However , the United States later forced other nations and American companies to restrict trade with Cuba with foreign subsidiaries .",
+    "sentence2": "However , the United States later pressured other nations and American companies with foreign subsidiaries to restrict trade with Cuba .",
+    "label": 1
+  },
+  {
+    "id": 6746,
+    "sentence1": "It was chosen as the 19th best film at the 7th Yokohama Film Festival .",
+    "sentence2": "It was elected as the 7th best film at the 19th Yokohama Film Festival .",
+    "label": 0
+  },
+  {
+    "id": 336,
+    "sentence1": "It has been estimated that Japan has a potential of 144 GW for offshore wind and 608 GW from onshore wind capacity .",
+    "sentence2": "It is estimated that Japan has the potential for 144 GW of onshore wind and 608 GW for offshore wind capacity .",
+    "label": 0
+  },
+  {
+    "id": 7620,
+    "sentence1": "Autonomous County of Rongshui Miao ( ; Standard Zhuang : ) is under the administration of Liuzhou , Guangxi Zhuang Autonomous Region , China .",
+    "sentence2": "Liuzhou , autonomous region of Guangxi Zhuang ( Standard Zhuang ) is under the administration of Rongshui Miao Autonome County , China .",
+    "label": 0
+  },
+  {
+    "id": 5275,
+    "sentence1": "Jody Breeze , Lil Duval , Lloyd , Trae , DJ Drama , Rick Ross and 8Ball 'MJG have all made their Cameo performances in the video .",
+    "sentence2": "Jody Breeze , Trae , Lloyd , Rick Ross , DJ Drama , Lil Duval and 8Ball 'MJG make all appearances in the video .",
+    "label": 1
+  },
+  {
+    "id": 7070,
+    "sentence1": "This means that the homotopic equivalence between M , W and N is homotopically a C-isomorphism .",
+    "sentence2": "This means that the homotopic equivalence between M , W , and N is homotopy to a C-isomorphism .",
+    "label": 0
+  },
+  {
+    "id": 2821,
+    "sentence1": "His views on the death of Greg Dyke in the radio soap , The Archers , are quoted by Grace Archer in his McTaggart Lecture of 2000 .",
+    "sentence2": "His views about the death of Grace Archer in the radio soap , The Archers , are quoted by Greg Dyke in his 2000 lecture on McTaggart .",
+    "label": 0
+  },
+  {
+    "id": 6772,
+    "sentence1": "There are other pilasters on the double column and simple pilasters on the second and third pillar .",
+    "sentence2": "There are simple pilasters on second and third pillar and double pilasters on the other pillars .",
+    "label": 0
+  },
+  {
+    "id": 1191,
+    "sentence1": "Warren Zevon wrote the song `` The Envoy '' , from his album of the same name in 1982 , in honour of Habib .",
+    "sentence2": "Warren Zevon wrote the song `` The Envoy '' , from his 1982 album of the same name , in honor of Habib .",
+    "label": 1
+  },
+  {
+    "id": 7756,
+    "sentence1": "It consists of dark gas clouds which are separated by large bright dust clouds .",
+    "sentence2": "It consists of dark gas clouds , which are separated by large , bright clouds of dust .",
+    "label": 1
+  },
+  {
+    "id": 55,
+    "sentence1": "In 1986 , Ray and sitcom actress Marla Gibbs were among the notables who helped dedicate Billie Holiday 's star on the Hollywood Walk of Fame .",
+    "sentence2": "In 1986 , Ray and Sitcom were actress Marla Gibbs among the notables who helped consecrate Billie Holiday Star on the Hollywood Walk of Fame .",
+    "label": 1
+  },
+  {
+    "id": 7714,
+    "sentence1": "DILIGENCE \u2013 For the law to neirest in Edinburgh was the Seik - Way .",
+    "sentence2": "DILIGENCE : For to neirest law in Edinburgh was the seik way .",
+    "label": 1
+  },
+  {
+    "id": 3948,
+    "sentence1": "The video game `` Metro 2033 '' features the underground city and secret metro .",
+    "sentence2": "The video game `` Metro 2033 '' provides the underground city and secret metro .",
+    "label": 1
+  },
+  {
+    "id": 6340,
+    "sentence1": "The school was taken over by Charles Kilroy in the 1960s . His son Patrick Kilroy took over running of Kilroy 's College in 1999 .",
+    "sentence2": "The school was taken over by Patrick Kilroy in the 1960s , and in 1999 his son Charles Kilroy took over the direction of Kilroy 's College .",
+    "label": 0
+  },
+  {
+    "id": 6498,
+    "sentence1": "In the region there are eutrophic brown to calcareous brown soils , brown soils , steep slopes , rocky outcrops near uncultivated land and mesotrophic rankers .",
+    "sentence2": "In the area there are eutrophic brown to calcareous brown soils , brown soils , steep slopes , rocky outcrops near undeveloped land , and mesotrophic rankers .",
+    "label": 1
+  },
+  {
+    "id": 6249,
+    "sentence1": "Access to the island of Harbour Road is via Mill Lane , which connects to North Fairlee Road ( A3054 ) .",
+    "sentence2": "Road access to North Fairlee Road is via Mill Lane , which connects to Island Harbour ( A3054 ) .",
+    "label": 0
+  },
+  {
+    "id": 7502,
+    "sentence1": "In 2002 , Global Exchange was awarded the Domestic Human Rights Award by CRLA and a San Francisco based international NGO .",
+    "sentence2": "In 2002 Global Exchange was awarded the Domestic Human Rights Award by CRLA , and international NGO based in San Francisco .",
+    "label": 1
+  },
+  {
+    "id": 335,
+    "sentence1": "If all are zero , then this is the quantum - Liouville - equation ( for a closed system ) , which is the quantum analogue of the classic Liouville equation .",
+    "sentence2": "If the are all zero , then this is quantum Liouville equation ( for a closed system ) , which is the quantum analog of the classical Liouville equation .",
+    "label": 1
+  },
+  {
+    "id": 4463,
+    "sentence1": "He had many imitators , including his son Alonzo Mart\u00ednez , who died in 1668 , among his students Juan de Mesa .",
+    "sentence2": "He had many imitators , including his son Alonzo Mart\u00ednez , who died in 1668 . His students included Juan de Mesa .",
+    "label": 1
+  },
+  {
+    "id": 3376,
+    "sentence1": "In cosmological cosmology , the energy of the physical vacuum appears as the cosmological constant .",
+    "sentence2": "The energy of the cosmological vacuum appears in physical cosmology as a cosmological constant .",
+    "label": 0
+  },
+  {
+    "id": 2704,
+    "sentence1": "The trains used to run from Karachi via Bahawalnagar to Delhi and vice versa .",
+    "sentence2": "Trains used to run from Bahawalnagar to Karachi and vice versa via Delhi .",
+    "label": 0
+  },
+  {
+    "id": 6603,
+    "sentence1": "It is found in southeastern Florida , the Cayman Islands , the Bahamas , Cuba and probably on other Caribbean islands .",
+    "sentence2": "It is located in southeastern Florida , the Cayman Islands , the Bahamas , Cuba and probably on other Caribbean islands .",
+    "label": 1
+  },
+  {
+    "id": 6990,
+    "sentence1": "From 1957 to 1971 the ER2 was built in Port Elizabeth . Birmingham switched to the series three in 1966 .",
+    "sentence2": "From 1957 to 1971 , the ER2 was built in Port Elizabeth , and in 1966 Birmingham changed to the three series .",
+    "label": 1
+  },
+  {
+    "id": 1825,
+    "sentence1": "There are simple pilasters on the second and third pillars and double pilasters on the other columns .",
+    "sentence2": "There are other pilasters on double pillar and simple pilasters on the second and third pillars .",
+    "label": 0
+  },
+  {
+    "id": 6817,
+    "sentence1": "Kurt Treu ( 15 September 1928 in Karja , Saare County , Estonia -- 6 June 1991 in Vienna , Austria ) , was a German classical philologist .",
+    "sentence2": "Kurt Treu ( born September 15 , 1928 in Karja , Saare County , Estonia -- June 6 , 1991 in Vienna , Austria ) was a German classical philologist .",
+    "label": 1
+  },
+  {
+    "id": 2693,
+    "sentence1": "43.0 % were German , 10.8 % Norwegian , 8.3 % Swedish , 7.4 % Irish and 5.9 % of Finnish descent according to the 2000 census .",
+    "sentence2": "43.0 % were of German , 10.8 % Norwegian , 8.3 % Swedish , 7.4 % Irish and 5.9 % Finnish ancestry according to Census 2000 .",
+    "label": 1
+  },
+  {
+    "id": 5703,
+    "sentence1": "The episode was directed by Ron Rubio and wrote by Kirker Butler .",
+    "sentence2": "The episode was directed by Ron Rubio , and written by Kirker Butler .",
+    "label": 1
+  },
+  {
+    "id": 4139,
+    "sentence1": "The following ships were used as ferries from Malta to Gozo between 1885 and 1978 :",
+    "sentence2": "Between 1885 and 1978 , the following ships were used from Malta to Gozo :",
+    "label": 1
+  },
+  {
+    "id": 4631,
+    "sentence1": "His grandfather , Hristo Tatarchev , was the brother of Mihail Tatarchev , one of the founders of IMRO .",
+    "sentence2": "His grandfather , Hristo Tatarchev , was brother of Mihail Tatarchev , one of the founders of the IMRO .",
+    "label": 1
+  },
+  {
+    "id": 2889,
+    "sentence1": "The Cayman Islands Olympic Committee was founded in 1973 and was recognised by the International Olympic Committee ( IOC ) in 1976 .",
+    "sentence2": "The Olympic Committee of the Cayman Islands was established in 1973 and was recognised by the International Olympic Committee ( IOC ) in 1976 .",
+    "label": 1
+  },
+  {
+    "id": 6115,
+    "sentence1": "Megasaurus is owned by Mike West and Transaurus is owned by Rick and Sheri Dorritie .",
+    "sentence2": "Owned by Rick and Sheri Dorritie and Transaurus , Rick Megasaurus is owned by Mike West .",
+    "label": 0
+  },
+  {
+    "id": 1887,
+    "sentence1": "The facade is divided into three vertical registers and two horizontal planes .",
+    "sentence2": "The facade is divided into three horizontal registers and two vertical levels .",
+    "label": 0
+  },
+  {
+    "id": 1855,
+    "sentence1": "17.1 % were German descent , 12.4 % Finnish , 10.5 % Norwegian , 9.4 % Italian , 6.4 % Irish and 5.9 % of Swedish origin .",
+    "sentence2": "17.1 % were of German , 12.4 % Finnish , 10.5 % Norwegian , 9.4 % Italian , 6.4 % Swedish and 5.9 % Irish ancestry .",
+    "label": 0
+  },
+  {
+    "id": 60,
+    "sentence1": "Vic participated in many different countries and fought for Armenia in the 2000 Olympic Games in Sydney , Australia .",
+    "sentence2": "In many countries , he participated in Vic and fought for Armenia at the 2000 Olympic Games in Sydney , Australia .",
+    "label": 1
+  },
+  {
+    "id": 3910,
+    "sentence1": "The 13th District Agricultural Association in the Yuba , better known as the Sacramento Valley -- Sutter Fair has long history and tradition .",
+    "sentence2": "Located in the Yuba , the 13th District Agricultural Association better known as the Sacramento Valley -- Sutter Fair is long on history and tradition .",
+    "label": 1
+  },
+  {
+    "id": 7273,
+    "sentence1": "The most important rivers of the district are the Willkanuta on the right border of the district and Sallqa Mayu , one of its western tributaries .",
+    "sentence2": "The most important rivers of the district are the Willkanuta on the western border of the district and the Sallqa Mayu , one of its right-wing tributaries .",
+    "label": 0
+  },
+  {
+    "id": 2332,
+    "sentence1": "Sukumar Prasad is a southern Indian guitarist who was the first Carnatic musician to play the South Indian musical art form of Carnatic music on the electric guitar .",
+    "sentence2": "Sukumar Prasad is a south Indian musical guitarist who was the first Carnatic musician to play the South Indian art form of Carnatic music on the electric guitar .",
+    "label": 1
+  },
+  {
+    "id": 5090,
+    "sentence1": "This episode marked the return of Spanky , who was Scotty Beckett 's sidekick from 1934 to 1935 .",
+    "sentence2": "This episode marked the return of Spanky , who from 1934 to 1935 was the Sidekick of Scotty Beckett .",
+    "label": 1
+  },
+  {
+    "id": 3904,
+    "sentence1": "Lakhang is a family name that belongs to a Singpho or Jinghpaw tribe living sparsely in India and Lahkang Ga of Kachin State , Myanmar .",
+    "sentence2": "Lakhang is a family name that belongs to a Singpho or Jinghpaw tribe that lives sparsely in the state of Kachin , Myanmar , and Lahkang Ga in India .",
+    "label": 0
+  },
+  {
+    "id": 1110,
+    "sentence1": "The Nationals wore the uniforms of the Washington Senators from 1924 on July 5 against the New York Giants , which wore the Giants - Uniforms of 1924 .",
+    "sentence2": "The Nationals wore the uniforms of the 1924 Washington Senators on July 5 against the Giants , who wore the 1924 New York Giants uniforms .",
+    "label": 0
+  },
+  {
+    "id": 3456,
+    "sentence1": "After Muhammad Khan had fled , Hasan Buzurg was captured and executed by the Chupanids .",
+    "sentence2": "After Hasan Buzurg had fled , Muhammad Khan was captured by the Chupanids and executed .",
+    "label": 0
+  },
+  {
+    "id": 3663,
+    "sentence1": "He served as Professor of Materia Medica in the London Homeopathic Medical College , and also taught at the Homoeopathic Hospital of New York .",
+    "sentence2": "He served as professor of Materia Medica at the London Homeopathic Medical College and also taught at the Homeopathic Hospital in New York .",
+    "label": 1
+  },
+  {
+    "id": 7642,
+    "sentence1": "A strategy for Eloise is `` uniform '' if , whenever formula _ 114 , formula _ 130 ; for Abelard , if formula _ 116 implies formula _ 130 .",
+    "sentence2": "A strategy for Eloise is '' uniform `` if always Formula 114 , Formula 130 , if Abelard implies Formula 116 Formula 130 .",
+    "label": 1
+  },
+  {
+    "id": 2467,
+    "sentence1": "The kit consists of an orange shirt , black shorts and orange socks .",
+    "sentence2": "The kit consists of an orange shirt , orange shorts and black socks .",
+    "label": 0
+  },
+  {
+    "id": 1563,
+    "sentence1": "On a scale of 0 ( very clean ) to 10 ( highly corrupt ) marked the Zimbabwe 2.0 corruption perception index .",
+    "sentence2": "On a scale of 0 ( very clean ) to 10 ( highly corrupt ) , the Corruption Perceptions Index marked Zimbabwe 2.0 .",
+    "label": 1
+  },
+  {
+    "id": 6584,
+    "sentence1": "They do not follow the pattern of caldera growth and destruction that other shield volcanoes do ; caldera may form , but they generally do not disappear .",
+    "sentence2": "They do not follow the pattern of caldera - growth and destruction that do other shield - volcanoes , caldera may disappear , but they generally do not form .",
+    "label": 0
+  },
+  {
+    "id": 5349,
+    "sentence1": "Rmetrics is a free , open source and computational development software project for teaching open finance .",
+    "sentence2": "Rmetrics is a free , open and open development software project for computational finance teaching .",
+    "label": 0
+  },
+  {
+    "id": 3223,
+    "sentence1": "Becker stopped writing , playing and recording music in 2009 for personal reasons and resumed in 2015 .",
+    "sentence2": "In 2009 , Beck Becker stopped writing , playing and recording music for personal reasons and continued in 2015 .",
+    "label": 1
+  },
+  {
+    "id": 7428,
+    "sentence1": "During the second Turkish war ( 1787-92 ) Repnin was , after Alexander Suvorov , the most successful of the Russian commanders .",
+    "sentence2": "During the Russian War ( 1787-92 ) , Repnin was the most successful of Turkey 's second Turkish commanders after Alexander Suvorov .",
+    "label": 0
+  },
+  {
+    "id": 633,
+    "sentence1": "The parakonsistent hexagon can be interpreted in various ways , including as a model of traditional logic , quantifications , modal logic , order theory , or logical logic .",
+    "sentence2": "The paraconsistent hexagon may be interpreted in various ways , including as a model of traditional logic , quantifications , modal logic , order theory or logical logic .",
+    "label": 1
+  },
+  {
+    "id": 3623,
+    "sentence1": "Claire Morgan ( born May 18 , 1980 in London , England ) is an internationally exposed sculptor and artist who lives and works in Belfast , Northern Ireland .",
+    "sentence2": "Claire Morgan ( born May 18 , 1980 in Belfast , Northern Ireland ) is an internationally exhibiting sculptor and artist who lives and works in London , England .",
+    "label": 0
+  },
+  {
+    "id": 3292,
+    "sentence1": "Presley was given a physical and allocated army serial number 53310761 before being sworn and leader of his group was made .",
+    "sentence2": "Presley was given a physical and assigned Army serial number 53310761 , before being sworn in and made leader of his group .",
+    "label": 1
+  },
+  {
+    "id": 63,
+    "sentence1": "For the first time in league history , Gary Gait of Rochester played against his twin brother Paul Gait of Philadelphia .",
+    "sentence2": "For the first time in the history of the league , Paul Gait from Rochester played against his twin brother Gary Gait of Philadelphia .",
+    "label": 0
+  },
+  {
+    "id": 4836,
+    "sentence1": "The 2012 season of Esiliiga , the second level of the Estonian football system , is the twenty-third season in the history of the League .",
+    "sentence2": "The 2012 season of the Esiliiga , the third level in the Estonian football system , is the twenty-second season in the league 's history .",
+    "label": 0
+  },
+  {
+    "id": 1936,
+    "sentence1": "No physical evidence for the existence of a historical person that fits the description of the Menehune has been discovered .",
+    "sentence2": "No physical evidence has been found for the existence of a historical person that fits in with the description of the Menehune .",
+    "label": 1
+  },
+  {
+    "id": 623,
+    "sentence1": "King Kong : Jean-Luc Ponty Plays the Music of Frank Zappa ( or simply King Kong ) is an album by French",
+    "sentence2": "King Kong : Jean - Luc Ponty plays the music by Frank Zappa ( or simply King Kong ) is an album of French ones",
+    "label": 1
+  },
+  {
+    "id": 2519,
+    "sentence1": "Yal\u0131k\u00f6y is a village connected to the district Tirebolu of the province of Giresun .",
+    "sentence2": "Yal\u0131k\u00f6y is a village connected to the Giresun district of Tirebolu province .",
+    "label": 0
+  },
+  {
+    "id": 6044,
+    "sentence1": "On April 1 , 2010 , Robertson made the first official maximum break of his career in his second round match at the China Open against Peter Ebdon in 2010 .",
+    "sentence2": "On April 1 , 2010 , Peter Ebdon made the first official maximum break of his career at the China Open 2010 against Robertson in his second lap .",
+    "label": 0
+  },
+  {
+    "id": 2971,
+    "sentence1": "He remained in Wales after 1815 , when his wife died , but with his health decreasing he returned to live in London in 1825 .",
+    "sentence2": "He remained in London after 1815 , when his wife died , but with his health decline he returned to live in Wales in 1825 .",
+    "label": 0
+  },
+  {
+    "id": 1210,
+    "sentence1": "On July 21 , 1919 the army was dissolved and transformed into the Crimean Rifle Division which in six days was renamed again into the 58th Rifle Division .",
+    "sentence2": "On July 21 , 1919 , the army was disbanded and transformed into the Crimean Rifle Division , which was renamed the 58th Rifle Division in six days .",
+    "label": 1
+  },
+  {
+    "id": 385,
+    "sentence1": "Federated searches are inherently as current as the individual information sources , as they are searched in real time .",
+    "sentence2": "Federated searches are inherently as individual as the current information sources because they are searched in real time .",
+    "label": 0
+  },
+  {
+    "id": 6047,
+    "sentence1": "It is a city in Puttur Taluk of Dakshina Kannada district , Karnataka , the population has 13,640 people",
+    "sentence2": "It is a city in Dakshina Kannada Taluk of Puttur district , Karnataka and has the population of 13,640 .",
+    "label": 0
+  },
+  {
+    "id": 7338,
+    "sentence1": "The shrub is usually between high and has leaves bipinnate .",
+    "sentence2": "The shrub is usually between bipinnate and has high leaves .",
+    "label": 0
+  },
+  {
+    "id": 821,
+    "sentence1": "Cool winds flow down from the local Calanterique forest and from the immense Cordillera Montecillos , a Biological Reserve on the southern edge of the valley .",
+    "sentence2": "Cool winds come from the local Calanterique - forest and from the immense Cordillera Montecillos , a biological reserve on the southern edge of the valley .",
+    "label": 1
+  },
+  {
+    "id": 2059,
+    "sentence1": "An edited version of the song was published by Jerry Wexler in 1969 as a single on the Atlantic label , produced by Cher .",
+    "sentence2": "An edited version of the song was released in 1969 , as a single on the Atlantic label by Jerry Wexler , produced by Cher .",
+    "label": 1
+  },
+  {
+    "id": 7664,
+    "sentence1": "Captain Richard Keats continued to serve as commander of `` Blanche '' and was part of a squadron under Captain Lavie blockading the port of Rochefort .",
+    "sentence2": "Captain Lavie continued to serve as a commander of `` Blanche '' and was part of a squadron under Captain Richard Keats , who blocked the port of Rochefort .",
+    "label": 0
+  },
+  {
+    "id": 81,
+    "sentence1": "When he died in 1719 , his eldest son , also called Joseph , followed initially Joseph Truman .",
+    "sentence2": "When he died in 1719 , his eldest son , also called Joseph , initially succeeded Joseph Truman .",
+    "label": 1
+  },
+  {
+    "id": 2243,
+    "sentence1": "FC Bayern Munich was the second German club to win the Intercontinental Cup after Borussia Dortmund in 1976 .",
+    "sentence2": "Borussia Dortmund were the second German club to win the Intercontinental Cup , after Bayern Munich in 1976 .",
+    "label": 0
+  },
+  {
+    "id": 1082,
+    "sentence1": "The River Comanca is a tributary of the River Redea in Romania .",
+    "sentence2": "The Redea River is a tributary of the Comanca River in Romania .",
+    "label": 0
+  },
+  {
+    "id": 6244,
+    "sentence1": "Neuenhagen bei Berlin is located next to Berlin in eastern Germany .",
+    "sentence2": "Neuenhagen near Berlin is located in eastern Germany next to Berlin .",
+    "label": 1
+  },
+  {
+    "id": 886,
+    "sentence1": "Born in Shelby County , Alabama , Sawyer moved with his parents to Lee County , Mississippi .",
+    "sentence2": "Sawyer , who was born in Lee County , Mississippi , moved with his parents to Shelby County , Alabama .",
+    "label": 0
+  },
+  {
+    "id": 4612,
+    "sentence1": "Soon thereafter , Li Huaiguang made a surprise attack on Li Jianhui and Yang ; Li Jianhui barely escaped with his life , while Yang was killed .",
+    "sentence2": "Soon after , Li Huaiguang made a surprise attack on Li Jianhui and Yang , Li Jianhui escaped little with his life , while Yang was killed .",
+    "label": 1
+  },
+  {
+    "id": 774,
+    "sentence1": "He was the son of Ivan Lorkovi\u0107 and the sibling of Mladen Lorkovi\u0107 .",
+    "sentence2": "He was the son of Ivan Lorkovi\u0107 and the brother of Mladen Lorkovi\u0107 .",
+    "label": 1
+  },
+  {
+    "id": 334,
+    "sentence1": "An alternative , more compact syntax is also provided , where DFDL properties are carried as non-native attributes on the XML Schema objects themselves .",
+    "sentence2": "An alternative , more compact syntax is also provided where DFDL properties are transferred as non-native attributes in the XML schema objects themselves .",
+    "label": 1
+  },
+  {
+    "id": 3152,
+    "sentence1": "The initial segment of Fulton Street as it exists today is the Fulton Mall between Adams Street and Flatbush Avenue .",
+    "sentence2": "The first segment of the Fulton Mall , as exists today , is Fulton Street between Adams Street and Flatbush Avenue .",
+    "label": 0
+  },
+  {
+    "id": 2041,
+    "sentence1": "Divya , who was called Vasundhara in her previous life , dies after this curse , and is reborn as Divya .",
+    "sentence2": "Divya , who was called Vasundhara in her previous life , dies after this curse and is reborn like Divya .",
+    "label": 1
+  },
+  {
+    "id": 6762,
+    "sentence1": "INPUT is a voluntary organization , supported by conference registration fees , various television organizations , individuals , and public institutions , agencies , and foundations .",
+    "sentence2": "INPUT is a voluntary organization supported by conference fees , public television broadcasting , individuals and various institutions , agencies and foundations .",
+    "label": 0
+  },
+  {
+    "id": 4926,
+    "sentence1": "Java calls these types primitive types , while they are called `` simple types '' in C # .",
+    "sentence2": "Java calls these types simple types , while in C # `` they are called primitive types '' .",
+    "label": 0
+  },
+  {
+    "id": 1051,
+    "sentence1": "During an interview in April 1994 `` Soap Opera Update '' Howarth said that the only thing he admired about Todd was his clothes style .",
+    "sentence2": "During an interview in April 1994 `` Soap Opera Update '' said that the only thing he admired about Howarth was his clothing style .",
+    "label": 0
+  },
+  {
+    "id": 4944,
+    "sentence1": "In 1902 Konstantinos Aspiotis , the son of Gerasimos , was director of the company .",
+    "sentence2": "In 1902 Gerasimos , son of Konstantinos Aspiotis , became the director of the company .",
+    "label": 0
+  },
+  {
+    "id": 7413,
+    "sentence1": "Hughes , born in Wales , founded two separate congregations in the city , preaching Welsh sermons to one , and English sermons to the other , every Sunday .",
+    "sentence2": "Hughes , born in Wales , founded two separate communities in the city and every Sunday preaching English sermons to one and Welsh sermons to the other .",
+    "label": 1
+  },
+  {
+    "id": 3220,
+    "sentence1": "It was first released in North America on February 26 , 1991 and later released in Japan in September 1991 .",
+    "sentence2": "It was first published in Japan on 26 February 1991 and later released in North America in September 1991 .",
+    "label": 0
+  },
+  {
+    "id": 4890,
+    "sentence1": "Lu\u00eds Carlos Dallastella ( born 28 July 1987 ) , known as Lu\u00eds Carlos , is a Brazilian footballer who plays as a goalkeeper for Paran\u00e1 .",
+    "sentence2": "Lu\u00eds Carlos Dallastella ( born July 28 , 1987 ) , also known as Lu\u00eds Carlos , is a Brazilian footballer who plays as goalkeeper for Paran\u00e1 .",
+    "label": 1
+  },
+  {
+    "id": 1208,
+    "sentence1": "Sadar Bazar Railway Station is a small railway station in Sadar Bazar , which is a residential and commercial area of Delhi 's North Delhi District .",
+    "sentence2": "Sadar Bazar Railway Station is a small railway station in North - Delhi , which is a residential and commercial area of Delhi district Sadar Bazar .",
+    "label": 0
+  },
+  {
+    "id": 7888,
+    "sentence1": "It protects an area of restinga , exotic rainforest and land modified by dense plantations to be restored .",
+    "sentence2": "It protects an area of restinga , exotic rainforest and land modified by dense plantations which is to be restored .",
+    "label": 1
+  },
+  {
+    "id": 7507,
+    "sentence1": "The resignation of Councillor Horace Muspratt ( Party ? , St. Peter 's , reported 15 April 1908 ) was elected to the Council on 2 June 1909 .",
+    "sentence2": "The resignation of Councillor Horace Muspratt ( party ? , St. Peter , elected on April 15 , 1908 ) was reported to the Council on 2 June 1909 .",
+    "label": 0
+  },
+  {
+    "id": 2556,
+    "sentence1": "On a smaller scale , Ohio hosts Minor League Baseball , Arena Football , Indoor Soccer , Mid - Level - Hockey and Lower Division Football .",
+    "sentence2": "On a smaller scale , Ohio hosts minor league baseball , arena football , mid-level football , indoor hockey , and lower division soccer .",
+    "label": 0
+  },
+  {
+    "id": 3193,
+    "sentence1": "The facility was dedicated in October 1963 completed on May 14 , 1964 .",
+    "sentence2": "The facility was completed in October 1963 on 14 May 1964 .",
+    "label": 0
+  },
+  {
+    "id": 7092,
+    "sentence1": "Shabbily Paul Paul revealed that Jason had only been stunned , and Jason had lied to Elizabeth to get blackmail money .",
+    "sentence2": "Paul sheepishly revealed that Jason had only been stunned , and Jason had lied to Elizabeth to get blackmail money .",
+    "label": 0
+  },
+  {
+    "id": 1906,
+    "sentence1": "John Gordon 's son was the soldier and MP Colonel Charles Gordon ( c.1776 -- 1858 ) .",
+    "sentence2": "John Gordon 's son was the soldier and deputy Colonel Charles Gordon ( c.1776 -- 1858 ) .",
+    "label": 1
+  },
+  {
+    "id": 7219,
+    "sentence1": "Octavian recognized the value of holding Egypt and had the kingdom annexed as a Roman province .",
+    "sentence2": "Octavian recognized the value of keeping Egypt , and annexed the kingdom as a Roman province .",
+    "label": 1
+  },
+  {
+    "id": 5136,
+    "sentence1": "Touchdown is the third album from Brighton - Band Brakes , based on Fat Cat Records in 2009 .",
+    "sentence2": "Touchdown is the third album from the Brighton-based band Brakes , released in 2009 on Fat Cat Records .",
+    "label": 0
+  },
+  {
+    "id": 3205,
+    "sentence1": "In 1933 Carleman published a short proof of what is now called the Denjoy -- Carleman -- Ahlfors theorem .",
+    "sentence2": "In 1933 , Ahlfors published a short proof of what is now called `` Denjoy -- Carleman '' sentence .",
+    "label": 0
+  },
+  {
+    "id": 7882,
+    "sentence1": "Rugi is a small village in Bagalkot , Karnataka , India , in the Mudhol district .",
+    "sentence2": "Rugi is a small village in Mudhol , district Bagalkot , Karnataka , India .",
+    "label": 0
+  },
+  {
+    "id": 5781,
+    "sentence1": "In April 2014 , president Kenneth Svendsen retired . Randy Garfield was named president in March 2014 .",
+    "sentence2": "In April 2014 , President Kenneth Svendsen retired , and Randy Garfield was elected president in March 2014 .",
+    "label": 1
+  },
+  {
+    "id": 7975,
+    "sentence1": "11206 Nizamabad Lokmanya Tilak Terminus Express reaches Nizamabad every Sunday at 23 : 15 hrs IST and leaves Lokmanya Tilak Terminus at 13 : 55 hrs IST the next day .",
+    "sentence2": "Nizamabad Lokmanya Tilak Terminus Express reaches Nizamabad every Sunday at 23 : 15 IST and leaves the Lokmanya Tilak Terminus at 13 : 55 IST the next day .",
+    "label": 1
+  },
+  {
+    "id": 17,
+    "sentence1": "Mr. Thuso Nokwanda Mbedu was born in Pietermaritzburg as Thuso Mbebu .",
+    "sentence2": "Thuso Nokwanda Mbedu was born Thuso Mbebu in Pietermaritzburg .",
+    "label": 1
+  },
+  {
+    "id": 6325,
+    "sentence1": "Authors may post documents on their institutional websites and in their own repositories with a link back to the ACM Digital Library 's permanently maintained Version of Record .",
+    "sentence2": "Authors can publish documents on their institutional websites and in their own repositories with a link back to the permanently maintained version of ACM Digital Library Record .",
+    "label": 1
+  },
+  {
+    "id": 59,
+    "sentence1": "Torre is a Wall Street Journal , USA Today , New York Times , and Amazon International 's Bestselling Author .",
+    "sentence2": "Torre is a New York Times , USA today , Wall Street Journal and Amazon International Bestselling Author .",
+    "label": 1
+  },
+  {
+    "id": 5949,
+    "sentence1": "In 1930 , Barbara Garth Jones married Eric Hosmer and had daughters Patricia Mary ( b1932 ) and Janet ( b1936 ) .",
+    "sentence2": "In 1930 , Eric Hosmer married Barbara Garth Jones and had his daughters Patricia Mary ( b1932 ) and Janet ( b1936 ) .",
+    "label": 1
+  },
+  {
+    "id": 6220,
+    "sentence1": "The heraldic coat of arms of Bavaria was designed by Eduard Ege in 1946 , following modern traditions .",
+    "sentence2": "The modern coat of arms of Bavaria was designed in 1946 by Eduard Ege according to heraldic traditions .",
+    "label": 0
+  },
+  {
+    "id": 6815,
+    "sentence1": "In 1983 , the school district closed high school and consolidated Waterford Township High School .",
+    "sentence2": "In 1983 , the school district closed high schools and consolidated Waterford Township High School .",
+    "label": 1
+  },
+  {
+    "id": 450,
+    "sentence1": "The extinct `` Nesoryzomys '' known from Santa Cruz , `` Nesoryzomys indefessus '' , is also different there ; other species of the genus survive on other islands .",
+    "sentence2": "There are also the other `` Nesoryzomys '' , '' Nesoryzomys indefessus '' , known from Santa Cruz , and other species of the genus survive on different islands .",
+    "label": 0
+  },
+  {
+    "id": 4367,
+    "sentence1": "Fossils from Algeria , India , Indonesia , Libya , Somalia , Turkey , North and South America , Europe and Iran are well-known .",
+    "sentence2": "Fossils are known from Algeria , India , Indonesia , Libya , Somalia , Turkey , North and South America , Europe and Iran .",
+    "label": 1
+  },
+  {
+    "id": 4335,
+    "sentence1": "This article lists the history record of the Green Bay at the University of Wisconsin -- Phoenix .",
+    "sentence2": "This article lists the Green Bay history of the University of Wisconsin -- Phoenix .",
+    "label": 1
+  },
+  {
+    "id": 2109,
+    "sentence1": "He died in 1909 in Calgary and was buried in Montreal .",
+    "sentence2": "He died in Montreal in 1909 and was buried in Calgary .",
+    "label": 0
+  },
+  {
+    "id": 3382,
+    "sentence1": "It was available for ordering on November 25 , 2013 , in Beijing , and November 29 , 2013 , in Shanghai .",
+    "sentence2": "It was available in Shanghai on 25 November 2013 and in Beijing on 29 November 2013 .",
+    "label": 0
+  },
+  {
+    "id": 6638,
+    "sentence1": "According to the research , active and complex programs that strengthen behavioral skills are effective .",
+    "sentence2": "According to the research , active and complex programs that strengthen behavioral capabilities are effective .",
+    "label": 1
+  },
+  {
+    "id": 1344,
+    "sentence1": "Partha Pratim Majumder was the mother of musician Bappa Mazumder , music composer Partha Sharothi Mojumdar and mime artist Majumder .",
+    "sentence2": "Partha Pratim Majumder was the mother of the musician Bappa Mazumder , music composer Partha Sharothi Mojumdar and pantomime artist Majumder .",
+    "label": 1
+  },
+  {
+    "id": 7590,
+    "sentence1": "The radial nerve and triangular brachii pass through the profunda interval and are therefore vulnerable .",
+    "sentence2": "The radial nerve and triangular brachii pass through the profunda interval and are hence vulnerable .",
+    "label": 1
+  },
+  {
+    "id": 5839,
+    "sentence1": "In April 1916 , a large number of Serbian troops were transported from Corfu to Greece in British and French warships .",
+    "sentence2": "In April 1916 , a large number of Serbian troops were transported in British and French naval vessels from Greece to mainland Corfu .",
+    "label": 0
+  },
+  {
+    "id": 1764,
+    "sentence1": "In time , Elkton became the American `` new Gretna Green , '' although hundreds of people are still married in Las Vegas each year .",
+    "sentence2": "Over time , Las Vegas became the new `` American Gretna Green '' , although hundreds of people are still married in Elkton each year .",
+    "label": 0
+  },
+  {
+    "id": 7696,
+    "sentence1": "Most Jewish anarchists supported anarchosyndicalism and communist anarchism , while a few were individualist anarchists .",
+    "sentence2": "Most Jewish anarchists supported anarcho-syndicalism and communist anarchism , while a few were individualist anarchists .",
+    "label": 1
+  },
+  {
+    "id": 3632,
+    "sentence1": "He was born in Wanganui and died at a private hospital in Dunedin .",
+    "sentence2": "He was born in Dunedin , died in a private hospital in Wanganui .",
+    "label": 0
+  },
+  {
+    "id": 4128,
+    "sentence1": "In February 2018 , the Utah House of Representatives passed a bill to legalize the `` right to try '' and grow medical marijuana plants for terminally ill patients .",
+    "sentence2": "In February 2018 , the House of Representatives of Utah adopted a bill to legalize the `` right to grow '' and try medical marijuana - plants for incurably ill patients .",
+    "label": 0
+  },
+  {
+    "id": 3026,
+    "sentence1": "Some reports claim `` 30 years or more '' , while others state `` 50 years or more '' .",
+    "sentence2": "Some reports assert `` 30 years or more '' , while others claim `` 50 years or more '' .",
+    "label": 1
+  },
+  {
+    "id": 4363,
+    "sentence1": "Also in 2015 , she took first place at the Pan American Cross Country Cup in 2015 and second place at the NACAC Championships 2015 in track athletics in 5000 meters .",
+    "sentence2": "Also in 2015 , she took first at the 2015 Pan American Cross Country Cup and second at the 2015 NACAC Championships in Athletics in the 5000 meters .",
+    "label": 1
+  },
+  {
+    "id": 7865,
+    "sentence1": "Born in Albury , she grew up in Melbourne and in the 1930 's went to Sydney to study nursing .",
+    "sentence2": "Born in Albury , she grew up in Melbourne and went to Sydney in the 1930s to study nursing .",
+    "label": 1
+  },
+  {
+    "id": 1633,
+    "sentence1": "The cars are defective and have moving parts that can break or become heavy .",
+    "sentence2": "The cars are defective and have moving parts that can break or become difficult .",
+    "label": 1
+  },
+  {
+    "id": 3532,
+    "sentence1": "On 6 March 2016 , he debuted in the Ukrainian Premier League for FC Metalist Kharkiv in a game against FC Volyn Lutsk .",
+    "sentence2": "On March 6 , 2016 , he debuted in the Ukrainian Premier League for FC Volyn Lutsk in a game against FC Metalist Kharkiv .",
+    "label": 0
+  },
+  {
+    "id": 2125,
+    "sentence1": "Having played for Millwall , Clapton Orient and Chelmsford City in Italy , Walsingham moved to England to play with Genoa and Bologna .",
+    "sentence2": "After playing for Millwall , Clapton Orient and Chelmsford City in England , Walsingham moved to Italy to play there with Genoa and Bologna .",
+    "label": 0
+  },
+  {
+    "id": 7924,
+    "sentence1": "Rededi , Rededia , Rededya or Ridada ( died 1022 ) was a legendary leader of the Kassogians , a Circassian tribe from the North Caucasus .",
+    "sentence2": "Rededi , Rededia , Kassogians , or Ridada ( died in 1022 ) were a legendary leader of the Rededya , a Circassian tribe from the North Caucasus .",
+    "label": 0
+  },
+  {
+    "id": 3684,
+    "sentence1": "The second fortress was built in stone by Alexander 's son Dmitry Alexandrovich in 1280 .",
+    "sentence2": "The second fortification was built in stone in 1280 by Alexander 's son Dmitry Alexandrovich .",
+    "label": 1
+  },
+  {
+    "id": 4399,
+    "sentence1": "The man tells Matt Murdock how , just before her death during the Battle of Stalingrad in the autumn of 1942 , he had received custody of little Natasha by a woman .",
+    "sentence2": "The man tells Natasha how he had been given custody of little Matt Murdock by a woman just before her death during the Battle of Stalingrad in autumn 1942 .",
+    "label": 0
+  },
+  {
+    "id": 3404,
+    "sentence1": "Anthopotamus myops is a species of hacklegilled burrower mayfly in the family Potamanthidae . It is found in eastern Canada and the southeastern United States .",
+    "sentence2": "Anthopotamus myops is a species of hacklegilled Burrower one-day fly in the Potamanthidae family . It is found in eastern Canada and southeastern United States .",
+    "label": 0
+  },
+  {
+    "id": 5635,
+    "sentence1": "His grandfather , Hristo Tatarchev , was brother of Mihail Tatarchev , one of the founders of the IMRO .",
+    "sentence2": "His grandfather , Mihail Tatarchev , was the brother of Hristo Tatarchev , one of the founders of IMRO .",
+    "label": 0
+  },
+  {
+    "id": 7919,
+    "sentence1": "The layout of Davey Glen Park is similar to that of Twin Pines and other parks in Belmont .",
+    "sentence2": "The layout of Belmont is similar to that of Twin Pines park and other parks in Davey Glen Park .",
+    "label": 0
+  },
+  {
+    "id": 7759,
+    "sentence1": "On September 8 , 2014 , David Burtka announced on his Twitter site that Harris and he were married in Italy at the weekend .",
+    "sentence2": "On September 8 , 2014 , Harris announced on his Twitter site that David Burtka and he were married on the weekend in Italy .",
+    "label": 0
+  },
+  {
+    "id": 5453,
+    "sentence1": "Ata\u00e7 was arrested in August 1998 in France with a red `` government official '' passport issued by Alaattin \u00c7ak\u0131c\u0131 at the Turkish embassy in Beijing .",
+    "sentence2": "Alaattin \u00c7ak\u0131c\u0131 was arrested in August 1998 in France with a red `` government official '' passport issued by Ata\u00e7 at the Turkish embassy in Beijing .",
+    "label": 0
+  },
+  {
+    "id": 4238,
+    "sentence1": "The show would be revamped as Up Late NW ( pronounced Up Late Northwest ) in September 2015 .",
+    "sentence2": "The show would be reconstructed in September 2015 as Up Late NW ( pronounced Up Late Northwest ) .",
+    "label": 1
+  },
+  {
+    "id": 6157,
+    "sentence1": "\u0141apino is a non-operational PKP railway station in Pomeranian Voivodeship ( \u0141apino ) , Poland .",
+    "sentence2": "\u0141apino is a non-operational PKP station in \u0141apino ( Pomeranian Voivodeship ) , Poland .",
+    "label": 1
+  },
+  {
+    "id": 6201,
+    "sentence1": "The schism was not repaired until the late 6th century for Milan and in the late 7th century for Aquileia .",
+    "sentence2": "The schism was not repaired until the late 7th century for Milan and the late 6th century for Aquileia .",
+    "label": 0
+  },
+  {
+    "id": 5428,
+    "sentence1": "It was available in Shanghai on 25 November 2013 and in Beijing on 29 November 2013 .",
+    "sentence2": "It was available for ordering on November 25 , 2013 , in Shanghai , and November 29 , 2013 , in Beijing .",
+    "label": 1
+  },
+  {
+    "id": 7964,
+    "sentence1": "Flossach is a long river in Bavaria , Germany , a right-wing tributary of the Mindel and an indirect tributary of the Danube right .",
+    "sentence2": "Flossach is a river on the right in Bavaria , Germany , a long tributary of the Mindel and an indirect tributary of the Danube right .",
+    "label": 0
+  },
+  {
+    "id": 5125,
+    "sentence1": "The first one has a narrow 0 in the date , while the second and the third have a broad 0 in different positions .",
+    "sentence2": "The first has a broad 0 in the date , while the second and the third have a narrow 0 in different positions .",
+    "label": 0
+  },
+  {
+    "id": 68,
+    "sentence1": "Anacharsis Evariste Baizeau ( 3 June 1821 , Paris -- 6 February 1910 , Nantes ) was a French military physician .",
+    "sentence2": "Anacharsis Evariste Baizeau ( June 3 , 1821 - February 6 , 1910 ) was a French military physician .",
+    "label": 0
+  },
+  {
+    "id": 5101,
+    "sentence1": "A short double track section was created in 2011 between Langensteinbach and the newly built Schie\u00dfh\u00fctten\u00e4cker railway station .",
+    "sentence2": "In 2011 , a short double track section was also created between Langensteinbach and the newly built station of Schie\u00dfh\u00fctten\u00e4cker .",
+    "label": 1
+  },
+  {
+    "id": 5536,
+    "sentence1": "The episode was written by Matt Warburton and directed by Adam Davidson .",
+    "sentence2": "The episode was written by Adam Davidson and is directed by Matt Warburton .",
+    "label": 0
+  },
+  {
+    "id": 3779,
+    "sentence1": "Instead , Jenkins kills Tidd when Tidd Said is protected and thrown into solitary confinement .",
+    "sentence2": "Jenkins instead protects Tidd when Tidd Said kills and is thrown in solitary confinement .",
+    "label": 0
+  },
+  {
+    "id": 3333,
+    "sentence1": "Despite this , their criminal activities with international gangs have grown enormously .",
+    "sentence2": "Despite this , their international activities with criminal gangs have grown tremendously .",
+    "label": 0
+  },
+  {
+    "id": 1899,
+    "sentence1": "Many of these points are uninhabited , see also the extreme communities of Canada for inhabited places .",
+    "sentence2": "Many of these points are extreme ; see also uninhabited communities of Canada for inhabited places .",
+    "label": 0
+  },
+  {
+    "id": 7560,
+    "sentence1": "Zala County is a district located in the northern part of Zalaegerszeg .",
+    "sentence2": "Zala County is a district in northern part of Zalaegerszeg .",
+    "label": 1
+  },
+  {
+    "id": 1502,
+    "sentence1": "Lydia Yeamans was born during a trip from Melbourne to Sydney off the coast of South Australia .",
+    "sentence2": "Lydia Yeamans was born during a trip from Sydney to Melbourne off the coast of South Australia .",
+    "label": 0
+  },
+  {
+    "id": 4927,
+    "sentence1": "The other two rivers are the Matiri River and the Mangles River .",
+    "sentence2": "The two other rivers are the Mangles River and the Matiri River .",
+    "label": 1
+  },
+  {
+    "id": 5467,
+    "sentence1": "The project received congratulations from the jury and a label by `` l Observeur du design 2015 '' .",
+    "sentence2": "The project obtained congratulations from the jury and received a label from `` l Observeur du design 2015 `` .",
+    "label": 1
+  },
+  {
+    "id": 2623,
+    "sentence1": "The Red Line extends north to Plano and southwest to Westmoreland Road .",
+    "sentence2": "The Red Line stretches north to Plano and southwest to Westmoreland Road .",
+    "label": 1
+  },
+  {
+    "id": 5062,
+    "sentence1": "Denny returned to politics in 1892 and defeated Sullivan .",
+    "sentence2": "In 1892 , Denny returned to politics and defeated Sullivan .",
+    "label": 1
+  },
+  {
+    "id": 4222,
+    "sentence1": "In January 2011 , FIBA Asia deputy secretary general Hagop Khajirian along with SBP president Manuel V. Pangilinan inspected the venue .",
+    "sentence2": "In January 2011 , the deputy general secretary of FIBA Asia , Manuel V. Pangilinan , inspected the venue with SBP - President Hagop Khajirian .",
+    "label": 0
+  },
+  {
+    "id": 3226,
+    "sentence1": "The U.S. Route 191 leads to the west of Douglas near New Mexico to Interstate 10 . The Arizona State Route 80 leads north to Bisbee and northeast to Interstate 10 in Willcox .",
+    "sentence2": "U.S. Route 191 leads north from Douglas to Interstate 10 near Willcox . Arizona State Route 80 leads west to Bisbee and northeast to Interstate 10 in New Mexico .",
+    "label": 0
+  },
+  {
+    "id": 1182,
+    "sentence1": "Baako had four children , one of whom is Kweku Baako Jnr , a journalist and publisher of the newspaper `` New Crusading Guide '' .",
+    "sentence2": "Baako had four children . One of them , Kweku Baako Jnr is a journalist and editor of the `` New Crusading Guide '' newspaper .",
+    "label": 1
+  },
+  {
+    "id": 1385,
+    "sentence1": "Lillian `` Lilly '' Truscott ( Emily Osment ) is the best friend of Miley Stewart and girlfriend to Oliver Oken on seasons 3 and 4 .",
+    "sentence2": "Lillian `` Lilly '' Truscott ( Emily Osment ) is the best girlfriend of Miley Stewart and friend of Oliver Oken on seasons 3 and 4 .",
+    "label": 1
+  },
+  {
+    "id": 5762,
+    "sentence1": "He was born on 23 October 1806 in New York , East Broadway .",
+    "sentence2": "He was born on 23 October 1806 in East Broadway , New York .",
+    "label": 1
+  },
+  {
+    "id": 3416,
+    "sentence1": "Norman Yemm dates briefly Madge ( Ray Murphy ) .",
+    "sentence2": "Briefly dates Ray Murphy ( Norman Yemm ) from Madge .",
+    "label": 0
+  },
+  {
+    "id": 1241,
+    "sentence1": "In 1926 she left Winniza and moved to St. Petersburg with her parents and brothers , where she met Ivan Samylovskii two years later .",
+    "sentence2": "In 1926 she left St. Petersburg and moved with her parents and brothers to Vinnitsa , where she met Ivan Samylovskii two years later .",
+    "label": 0
+  },
+  {
+    "id": 4798,
+    "sentence1": "There are approximately 50,000 companies in Brussels , of which around 2,200 are foreign .",
+    "sentence2": "There are approximately 50,000 businesses in Brussels , of which around 2,200 are foreign .",
+    "label": 0
+  },
+  {
+    "id": 2037,
+    "sentence1": "For the first time in league history , Gary Gait of Rochester played against his twin brother Paul Gait of Philadelphia .",
+    "sentence2": "For the first time in the history of the league , Gary Gait von Rochester played against his twin brother Paul Gait of Philadelphia .",
+    "label": 1
+  },
+  {
+    "id": 7480,
+    "sentence1": "STX Europe was acquired by Aker Yards in 2008 .",
+    "sentence2": "Aker Yards was acquired in 2008 by STX Europe .",
+    "label": 0
+  },
+  {
+    "id": 7135,
+    "sentence1": "In December 2010 , Torchmark sold United Investors Life to Birmingham , Alabama-based Protective Life Corporation .",
+    "sentence2": "In December 2010 , Torchmark United Investors Life sold to Protective Life Corporation , Birmingham , Alabama .",
+    "label": 1
+  },
+  {
+    "id": 3,
+    "sentence1": "In January 2011 , the Deputy Secretary General of FIBA Asia , Hagop Khajirian , inspected the venue together with SBP - President Manuel V. Pangilinan .",
+    "sentence2": "In January 2011 , FIBA Asia deputy secretary general Hagop Khajirian along with SBP president Manuel V. Pangilinan inspected the venue .",
+    "label": 1
+  },
+  {
+    "id": 892,
+    "sentence1": "The Honduran football team , Atl\u00e9tico Pinares , played in the second tier of local football until it sold its franchise to Comayagua F.C . in 2012 .",
+    "sentence2": "The local football team , Atl\u00e9tico Pinares , played in the second row of Honduran football until it sold its franchise to Comayagua F.C . in 2012 .",
+    "label": 0
+  },
+  {
+    "id": 2283,
+    "sentence1": "The United States , however , later forced other nations and foreign companies with American subsidiaries to restrict trade with Cuba .",
+    "sentence2": "However , the United States later pressured other nations and foreign companies with American subsidiaries to restrict trade with Cuba .",
+    "label": 1
+  },
+  {
+    "id": 2489,
+    "sentence1": "The U.S. Route 191 leads west of Douglas to Interstate 10 near New Mexico , the Arizona State Route 80 leads north to Bisbee and to the northeast to Interstate 10 in Willcox .",
+    "sentence2": "U.S. Route 191 leads west from Douglas to Interstate 10 near New Mexico . Arizona State Route 80 leads north to Bisbee and northeast to Interstate 10 in Willcox .",
+    "label": 1
+  },
+  {
+    "id": 1450,
+    "sentence1": "Andr\u00e9s Iniesta has won 31 trophies , only surpassed by Xavi as the most successful Spanish player in history .",
+    "sentence2": "Andr\u00e9s Iniesta has won 31 trophies , which were only surpassed by Xavi as the most successful Spanish player in history .",
+    "label": 1
+  },
+  {
+    "id": 3732,
+    "sentence1": "Tia is the goddess of peaceful death in the Haida mythology . It is considered a duality . Its counterpart is Ta'xet , the Haida God of violent death .",
+    "sentence2": "Tia is the goddess of peaceful death in the mythology of Haida , it is considered duality , its counterpart is Ta ' ; xet , the Haida - God of violent death .",
+    "label": 1
+  },
+  {
+    "id": 7898,
+    "sentence1": "The Rond\u00f4nia ( Juru\u00e1 - River ) is a river in the state of Rond\u00f4nia in western Brazil .",
+    "sentence2": "The Juru\u00e1 River ( Rond\u00f4nia ) is a river in the state of Rond\u00f4nia in western Brazil .",
+    "label": 1
+  },
+  {
+    "id": 4825,
+    "sentence1": "Iij\u00e4rvi - Lake ( Ristij\u00e4rvi ) is a medium-sized lake in the main catchment area of Kainuu and is located in the region of Oulujoki , northern Finland .",
+    "sentence2": "Lake Iij\u00e4rvi ( Ristij\u00e4rvi ) is a medium-sized lake in the Kainuu main catchment area . It is located in the Oulujoki region , northern Finland .",
+    "label": 1
+  },
+  {
+    "id": 742,
+    "sentence1": "Following this uprising , Major Noel tried unsuccessfully to bring Simko and other Kurdish nationalist leaders , including Shaykh Mahmud , together .",
+    "sentence2": "Following this uprising , Major Noel tried unsuccessfully to bring Shaykh Mahmud and other Kurdish nationalist leaders , including Simko , together .",
+    "label": 0
+  },
+  {
+    "id": 588,
+    "sentence1": "In his debut season in New South Wales with St. George Dragons in 1957 , he represented Sydney Firsts and Sydney .",
+    "sentence2": "In his debut New South Wales season with the St. George Dragons in 1957 , he represented for both Sydney firsts and Sydney .",
+    "label": 1
+  },
+  {
+    "id": 7170,
+    "sentence1": "He has done session work for Mick Jagger , Paul McCartney , The Muppets , Mike Oldfield , Sting and Stevie Wonder .",
+    "sentence2": "He has session work for Mike Oldfield , Muppets , Mick Jagger , Paul McCartney , Sting and Stevie Wonder .",
+    "label": 1
+  },
+  {
+    "id": 3504,
+    "sentence1": "The Ducin River is a tributary of the River Ducinoiu in Romania .",
+    "sentence2": "The Ducin River is a tributary of the Ducinoiu River in Romania .",
+    "label": 1
+  },
+  {
+    "id": 1910,
+    "sentence1": "Liuzhou , autonomous region of Guangxi Zhuang ( Standard Zhuang ) is under the administration of Rongshui Miao Autonome County , China .",
+    "sentence2": "Liuzhou , Guangxi Zhuang Autonomous Region ( Standard Zhuang ) is under the administration of Rongshui Miao Autonomous County , China .",
+    "label": 1
+  },
+  {
+    "id": 4566,
+    "sentence1": "Until 1999 , the northwest territories were part of the Baffin region of Queen Elizabeth Islands .",
+    "sentence2": "Until 1999 , the Queen Elizabeth Islands were part of the Baffin Region of the Northwest Territories .",
+    "label": 0
+  },
+  {
+    "id": 1958,
+    "sentence1": "Hamilton Hill has one high school , Hamilton Senior High School , and two primary schools , East Hamilton Hill Primary School and Southwell Primary School .",
+    "sentence2": "Hamilton Hill has a primary school , Hamilton Senior High School , and two high schools , East Hamilton Hill Primary School and Southwell Primary School .",
+    "label": 0
+  },
+  {
+    "id": 7247,
+    "sentence1": "Xiong County or Xiongxian is a county under the jurisdiction of Baoding prefecture-level city , Hebei , China .",
+    "sentence2": "Xiong County or Xiongxian is a county under the jurisdiction of Baoding Prefecture - Level City , Hebei , China .",
+    "label": 1
+  },
+  {
+    "id": 5933,
+    "sentence1": "After Muhammad Khan fled , Hasan Buzurg was captured by the Chupanids and executed .",
+    "sentence2": "After Hasan Buzurg had fled , Muhammad Khan was captured by the Chupanids and executed .",
+    "label": 0
+  },
+  {
+    "id": 4766,
+    "sentence1": "During this period , Olga von Kornilov was divorced and married her fellow student Nikolay Molchanov .",
+    "sentence2": "During this period Olga divorced Kornilov and married her fellow student Nikolay Molchanov .",
+    "label": 0
+  },
+  {
+    "id": 6593,
+    "sentence1": "Kumbhavurutty - waterfall is a famous waterfall situated in southern India , near Aryankavu panchayath in Kollam - district of Kerala near Tamil Nadu - border .",
+    "sentence2": "Kumbhavurutty Waterfall is a famous waterfalls in South India situated near Aryankavu panchayath in Kollam district of Kerala near Tamil Nadu border .",
+    "label": 1
+  },
+  {
+    "id": 19,
+    "sentence1": "John Barrow Island is a member of the Queen Elizabeth Islands and the Canadian Arctic Archipelago in the territory of Nunavut .",
+    "sentence2": "John Barrow Island is a member of the Canadian Arctic Archipelago and the Queen Elizabeth Islands in the Nunavut area .",
+    "label": 0
+  },
+  {
+    "id": 247,
+    "sentence1": "Eupithecia mandschurica is a moth in the Geometridae family , which is found in Japan ( Amur ) and Russia .",
+    "sentence2": "Eupithecia mandschurica is a moth in the family Geometridae . It is found in Russia ( Amur ) and Japan .",
+    "label": 0
+  },
+  {
+    "id": 913,
+    "sentence1": "Its lowest record temperature was on April 28 , 1981 , while its highest record temperatures was on December 19 , 1981 .",
+    "sentence2": "Its highest record temperature was on April 28 , 1981 , while its lowest record temperature was 19 December 1981 .",
+    "label": 0
+  },
+  {
+    "id": 7972,
+    "sentence1": "During that period , there were several competing organisations on the radical - Republican side of Irish politics .",
+    "sentence2": "There were several competing organisations on the Irish side of radical republican politics during this period .",
+    "label": 0
+  },
+  {
+    "id": 299,
+    "sentence1": "Some reports claim `` 30 years or more '' , while others assert `` 50 years or more '' .",
+    "sentence2": "Some reports claim `` 30 years or more '' , while others state `` 50 years or more '' .",
+    "label": 1
+  },
+  {
+    "id": 715,
+    "sentence1": "`` Captain '' was broken in 1739 , and eventually rolled up in 1762 .",
+    "sentence2": "`` Captain '' was broken in 1739 , and eventually hulked up in 1762 .",
+    "label": 1
+  },
+  {
+    "id": 4853,
+    "sentence1": "Sessiles to this primary comb will be secondary combs , however all subsequent combs under the protection of the envelope .",
+    "sentence2": "Sessile to this primary comb will be subsequent combs will be all secondary combs , however , under the protection of the envelope .",
+    "label": 0
+  },
+  {
+    "id": 2114,
+    "sentence1": "In 1986 , Ray and sitcom actress Billie Holiday were among the notables , who helped dedicate Marla Gibbs 's star on the Hollywood Walk of Fame .",
+    "sentence2": "In 1986 , Ray and Sitcom were actress Marla Gibbs among the notables who helped consecrate Billie Holiday Star on the Hollywood Walk of Fame .",
+    "label": 0
+  },
+  {
+    "id": 1999,
+    "sentence1": "`` Even a bee could move an ox when it knows where to bite .",
+    "sentence2": "`` Even a bee could move an ox provided it knows where to bite . ''",
+    "label": 1
+  },
+  {
+    "id": 5719,
+    "sentence1": "He died in 1909 in Calgary and was buried in Montreal .",
+    "sentence2": "He died in Calgary in 1909 and was buried in Montreal .",
+    "label": 1
+  },
+  {
+    "id": 7245,
+    "sentence1": "When the police refused , they entered to throw out the CORE group .",
+    "sentence2": "When the police refused , they entered to kick the CORE group out .",
+    "label": 1
+  },
+  {
+    "id": 3191,
+    "sentence1": "In 1892 , Sullivan returned to politics and defeated Denny .",
+    "sentence2": "Sullivan returned to politics in 1892 and defeated Denny .",
+    "label": 1
+  },
+  {
+    "id": 5265,
+    "sentence1": "By car , it is north of Paris , east of the English Channel , south of Brussels , and south of Amsterdam .",
+    "sentence2": "It is by car to the north of Paris , east of the Channel , south of Brussels and south of Amsterdam .",
+    "label": 1
+  },
+  {
+    "id": 3374,
+    "sentence1": "Tangerine Confectionery has factories in Blackpool , Cleckheaton , Liverpool , Pontefract , York .",
+    "sentence2": "Tangerine Confectionery factories in Blackpool , Cleckheaton , York , Pontefract and Liverpool .",
+    "label": 1
+  },
+  {
+    "id": 2642,
+    "sentence1": "It was written by famous lyricist Vairamuthu , composed by the famous music director Dhina . It captures the theme of the story with simple and effective words .",
+    "sentence2": "It was written by the famous lyricist Vairamuthu , composed by the famous music director Dhina , who captures the theme of history with simple and effective words .",
+    "label": 1
+  },
+  {
+    "id": 2675,
+    "sentence1": "A number of users have recommended to all users that they uninstall the Blue Frog program , because it is no longer useful without active Blue Security servers .",
+    "sentence2": "A number of users have recommended all users to uninstall the Blue Frog program , as it is no longer useful without the Blue Security servers active .",
+    "label": 1
+  },
+  {
+    "id": 4082,
+    "sentence1": "Eoacmaea albonotata is a species of sea snail , a true limpet , a marine gastropod mollusk in the Eoacmaeidae family , one of the families of true limpets .",
+    "sentence2": "Eoacmaea albonotata is a species of sea snail , a true limpet , a true gastropod mollusk in the Eoacmaeidae family , one of the families of the Marine limpets .",
+    "label": 0
+  },
+  {
+    "id": 3579,
+    "sentence1": "He played in 189 Belgian Pro - League - games during thirteen seasons , mainly with Club Bruges , with which he won nine national titles , including two big championships .",
+    "sentence2": "He played in 189 Belgian Pro League games during thirteen seasons , mainly with Club Brugge with which he won nine major titles , including two national championships .",
+    "label": 0
+  },
+  {
+    "id": 5694,
+    "sentence1": "Lucky Wahyu ( born April 1 , 1990 ) is an Indonesian footballer who plays for Barito Putera in the Indonesia Super League .",
+    "sentence2": "Lucky Wahyu ( born April 1 , 1990 ) is an Indonesian football player who plays for Barito Putera in the Indonesia Super League .",
+    "label": 1
+  },
+  {
+    "id": 225,
+    "sentence1": "After the Belgian Revolution of 1830 , the Southern Netherlands ( including South and Central Brabant ) became independent as Luxembourg and later also Belgium .",
+    "sentence2": "After the Belgian Revolution of 1830 , the southern Netherlands ( including South and Central Brabant ) became independent as Luxembourg and later also as Belgium .",
+    "label": 1
+  },
+  {
+    "id": 4050,
+    "sentence1": "The resulting project transformed the palace spaces into common areas and the milling factory into bedrooms .",
+    "sentence2": "The resulting project transformed the palace spaces into common areas and the mill factory into the bedrooms .",
+    "label": 1
+  },
+  {
+    "id": 2871,
+    "sentence1": "Jody Breeze , Lil Duval , Lloyd , Trae , DJ Drama , Rick Ross and 8Ball 'MJG made all their cameo appearances in the video .",
+    "sentence2": "Jody Breeze , Trae , Lloyd , Rick Ross , DJ Drama , Lil Duval and 8Ball & MJG all make cameo appearances in the video .",
+    "label": 1
+  },
+  {
+    "id": 4072,
+    "sentence1": "These prejudices can be formalized by informal regulations , or they can be restrictive but negatively affect the learning atmosphere of a school .",
+    "sentence2": "These prejudices can be formalized by restrictive regulations , or they can be informal , but they can adversely affect the learning atmosphere of a school .",
+    "label": 0
+  },
+  {
+    "id": 3685,
+    "sentence1": "The school was taken over in the 1960s by Patrick Kilroy , and his son Charles Kilroy took over the management of Kilroy 's College in 1999 .",
+    "sentence2": "The school was taken over by Charles Kilroy in the 1960s , and in 1999 his son Patrick Kilroy took over the management of Kilroy 's College .",
+    "label": 0
+  },
+  {
+    "id": 5448,
+    "sentence1": "Brazil proposed a military alliance to Rosas : Rosas would take Uruguay with Argentine support , and Brazil would take the Riograndese Republic with Brazilian support .",
+    "sentence2": "Brazil proposed a military alliance with Rosas : Rosas would take over Uruguay with Brazilian support , and Brazil would take the Republic of Riograndese with Argentine support .",
+    "label": 0
+  },
+  {
+    "id": 958,
+    "sentence1": "In order to help Carter , he first tries to get the hidden money from Wilson 's moll , Peerless Pauline ( Eve Arden ) , but fails .",
+    "sentence2": "In order to help Carter , he first tries to get the hidden money from Wilson 's Moll , Peerless Pauline ( Eve Arden ) , but it fails .",
+    "label": 1
+  },
+  {
+    "id": 6664,
+    "sentence1": "The six people killed were four Burmese citizens and two Russians .",
+    "sentence2": "The six people killed were four Russian and two Burmese citizens .",
+    "label": 0
+  },
+  {
+    "id": 4704,
+    "sentence1": "The film was released in Argentina on 6 August 1992 and was later published in Spain .",
+    "sentence2": "The film was released on August 6 , 1992 , in Spain , and was released later in Argentina .",
+    "label": 0
+  },
+  {
+    "id": 2015,
+    "sentence1": "They consist of nearly 30 expatriates , some members of the US Communist Party , while others are left-wing writers or English teachers .",
+    "sentence2": "They consist of nearly 30 expatriates , some members of the US Communist Party while others are English writers or leftist teachers .",
+    "label": 0
+  },
+  {
+    "id": 2794,
+    "sentence1": "North Tayside and North Perthshire replaced part of the Perth constituency and part of the constituency of Perth .",
+    "sentence2": "Perth and North Perthshire replaced a part of the constituency of North Tayside and part of the Perth constituency .",
+    "label": 0
+  },
+  {
+    "id": 7400,
+    "sentence1": "Pilao is a village in Myitkyina District in Kachin State in the Hsawlaw Township of north-eastern Burma .",
+    "sentence2": "Pilao is a village in Myitkyina district in the Kachin state of Hsawlaw in northeastern Burma .",
+    "label": 1
+  },
+  {
+    "id": 2562,
+    "sentence1": "Euthria effendyi is a species of sea snail , a marine gastropod mollusc in the family Buccinidae , the true whelks .",
+    "sentence2": "Euthria effendyi is a species of sea snail , a true gastropod mollusc in the Buccinidae family , the navy whelks .",
+    "label": 0
+  },
+  {
+    "id": 396,
+    "sentence1": "In Spain ( Catalonia ) there are a number of festivals and traditions .",
+    "sentence2": "There are a number of festivals and traditions in Catalonia ( Spain ) .",
+    "label": 1
+  },
+  {
+    "id": 5786,
+    "sentence1": "Lee married Lady Elizabeth Pope , daughter of Thomas Pope , 2nd Earl of Downe ( later third wife of Robert Bertie , 3rd Earl of Lindsey ) .",
+    "sentence2": "Robert Bertie married Lady Elizabeth Pope , daughter of Thomas Pope , 2nd Earl of Downe ( later the third wife of Lee , 3rd Earl of Lindsey ) .",
+    "label": 0
+  },
+  {
+    "id": 4787,
+    "sentence1": "Therefore , the electronic library of the Academy is an integral part of the educational process and scientific activity a recognized global channel in the virtual information environment .",
+    "sentence2": "Therefore , the electronic library of the Academy is an integral part of the educational process and scientific activity a recognized virtual channel in the global information environment .",
+    "label": 0
+  },
+  {
+    "id": 3054,
+    "sentence1": "The river Dorolea is a tributary of the river Cu\u015fma in Romania .",
+    "sentence2": "The river Cu\u015fma is a tributary of the River Dorolea in Romania .",
+    "label": 0
+  },
+  {
+    "id": 3313,
+    "sentence1": "In certain regions , Windows 7 copies were only activated in and could only be sold in a specific region .",
+    "sentence2": "In certain regions , copies of Windows 7 were only sold in and could only be activated in a certain region .",
+    "label": 0
+  },
+  {
+    "id": 1591,
+    "sentence1": "In his debut season at Sydney with St. George Dragons in 1957 , he represented both Sydney Firsts and New South Wales .",
+    "sentence2": "In his debut Sydney season with the St. George Dragons in 1957 , he represented for both Sydney firsts and New South Wales .",
+    "label": 1
+  },
+  {
+    "id": 5321,
+    "sentence1": "Oenopota laticostulata is a species of small sea snail , a marine gastropod mollusk in the Mangeliidae family .",
+    "sentence2": "Oenopota laticostulata is a species of marine sea snail , a small gastropod mollusk in the family Mangeliidae .",
+    "label": 0
+  },
+  {
+    "id": 2258,
+    "sentence1": "This time we had barely played the songs live , we wrote a few of them in the studio and we really used the studio as an instrument .",
+    "sentence2": "This time round we wrote barely played the songs live , we had a few of them in the studio and we really used the studio as an instrument .",
+    "label": 0
+  },
+  {
+    "id": 4655,
+    "sentence1": "The new railway was used to carry ore from Moanda to the port of Owendo near Libreville .",
+    "sentence2": "The new railway was used to transport ore from Libreville to the port of Owendo near Moanda .",
+    "label": 0
+  },
+  {
+    "id": 5770,
+    "sentence1": "In time , Elkton became the American `` new Gretna Green , '' although hundreds of people are still married in Las Vegas each year .",
+    "sentence2": "Over time , Elkton became the American `` new Gretna Green '' , though hundreds of people in Las Vegas are still married each year .",
+    "label": 1
+  },
+  {
+    "id": 7390,
+    "sentence1": "17.1 % were of German , 12.4 % Finnish , 10.5 % Norwegian , 9.4 % Italian , 6.4 % Irish and 5.9 % Swedish ancestry .",
+    "sentence2": "17.1 % were German , 12.4 % Finnish , 10.5 % Norwegian , 9.4 % Italian , 6.4 % Swedish and 5.9 % of Irish extraction .",
+    "label": 0
+  },
+  {
+    "id": 1121,
+    "sentence1": "The NFL Europe League 1999 season was the fifth season for the franchise in the Rhine Fire ( NFLEL ) .",
+    "sentence2": "The 1999 Rhein Fire season was the fifth season for the franchise in the NFL Europe League ( NFLEL ) .",
+    "label": 0
+  },
+  {
+    "id": 773,
+    "sentence1": "Wallace was born in Church Hill , Maryland . He died in Haverford , Pennsylvania .",
+    "sentence2": "Wallace was born in Haverford , Pennsylvania and died in Church Hill , Maryland .",
+    "label": 0
+  },
+  {
+    "id": 1015,
+    "sentence1": "The Armenian Embassy in China also covers South Korea , Vietnam , and Singapore .",
+    "sentence2": "Armenian Embassy in China also covers Singapore , Vietnam and South Korea .",
+    "label": 1
+  },
+  {
+    "id": 1583,
+    "sentence1": "Access to the island of Harbour Road is via Mill Lane , which connects to North Fairlee Road ( A3054 ) .",
+    "sentence2": "The access to North Fairlee Road is via Mill Lane , which connects to the Island Harbour ( A3054 ) .",
+    "label": 0
+  },
+  {
+    "id": 6096,
+    "sentence1": "His family was American and their earliest English ancestor was Thomas Bliss , who emigrated from Belstone to New England in 1635 , Devonshire .",
+    "sentence2": "His family was of English ancestry and their earliest American ancestor was Thomas Bliss , who emigrated from Belstone , Devonshire to New England in 1635 .",
+    "label": 0
+  },
+  {
+    "id": 6128,
+    "sentence1": "The heraldic coat of arms of Bavaria was designed in 1946 by Eduard Ege according to modern traditions .",
+    "sentence2": "The heraldic coat of arms of Bavaria was designed by Eduard Ege in 1946 , following modern traditions .",
+    "label": 1
+  },
+  {
+    "id": 3545,
+    "sentence1": "He had many imitators , including his son Juan de Mesa , who died in 1668 . His students included Alonzo Mart\u00ednez .",
+    "sentence2": "He had many imitations , including his son Alonzo Mart\u00ednez , who died in 1668 , and his students included Juan de Mesa .",
+    "label": 0
+  },
+  {
+    "id": 4184,
+    "sentence1": "Such a scenario is indirectly supported by the absence , among the Sami , of the southwestern mtDNAs that are characteristic of northwestern Europeans and pre-V .",
+    "sentence2": "Such a scenario is indirectly supported by the absence of the south-western mtDNAs , which are characteristic of northwestern Europeans and pre-V , among the Sami .",
+    "label": 1
+  },
+  {
+    "id": 190,
+    "sentence1": "Special guests were Fumiaki Nishihara , Go Nakanishi , Kenji Kamiyama , Shinichiro Watanabe and Hachioji-P .",
+    "sentence2": "Special guests at the event were Kenji Kamiyama , Shinichiro Watanabe , Go Nakanishi , Fumiaki Nishihara and Hachioji-P .",
+    "label": 1
+  },
+  {
+    "id": 1652,
+    "sentence1": "In February 2018 , the Utah House of Representatives passed a bill to legalize the `` right to try '' and grow medical marijuana plants for incurably ill patients .",
+    "sentence2": "In February 2018 , the Utah House of Representatives passed a bill to legalize the `` right to try '' and grow medical marijuana plants for terminally ill patients .",
+    "label": 1
+  },
+  {
+    "id": 1196,
+    "sentence1": "C2c uses Class 357 and Class 387 units on the London , Tilbury and Southend Railway tracks from London Fenchurch Street and Southend to Shoeburyness .",
+    "sentence2": "C2c uses Class 357 and Class 387 units on services down the London , Tilbury and Southend Railway line from London Fenchurch Street and Southend to Shoeburyness .",
+    "label": 1
+  },
+  {
+    "id": 2240,
+    "sentence1": "Rugi is a small village in Bagalkot , Karnataka , India , district Mudhol .",
+    "sentence2": "Rugi is a small village in Bagalkot , Karnataka , India , in the Mudhol district .",
+    "label": 1
+  },
+  {
+    "id": 3045,
+    "sentence1": "The variable region of each immunoglobulin heavy or light chain is encoded in several pieces -- known as gene segments ( subgenes ) .",
+    "sentence2": "The variable region of each heavy or light immunoglobulin chain is encoded in several pieces -- known as gene segments ( subgenes ) .",
+    "label": 1
+  },
+  {
+    "id": 4592,
+    "sentence1": "In 1942 , the Japanese armed forces occupied the Philippines and entered Abra .",
+    "sentence2": "In 1942 , the Japanese armed forces entered the Philippines and occupied Abra .",
+    "label": 0
+  },
+  {
+    "id": 1018,
+    "sentence1": "Knavesmire Primary School is located on Knavesmire Road , at the southern end of Campleshon Road .",
+    "sentence2": "The Knavesmire Primary School is located in Campleshon Road , on the southern end of Knavesmire Road .",
+    "label": 0
+  },
+  {
+    "id": 2772,
+    "sentence1": "Claire Morgan ( born 18 May 1980 in Belfast , Northern Ireland ) is an internationally exhibited sculptor and artist who lives and works in London , England .",
+    "sentence2": "Claire Morgan ( born May 18 , 1980 in Belfast , Northern Ireland ) is an internationally exhibiting sculptor and artist who lives and works in London , England .",
+    "label": 1
+  },
+  {
+    "id": 3473,
+    "sentence1": "Since January 2013 , Drew Springer , Jr. , a businessman from M\u00fcnster in Cooke County , has represented Dickens County in the Texas House of Representatives .",
+    "sentence2": "Since January 2013 , Drew Springer , Jr. , a businessman from M\u00fcnster in Dickens County , has represented Cooke County in the Texas House of Representatives .",
+    "label": 0
+  },
+  {
+    "id": 7932,
+    "sentence1": "Laura Solari ( January 5 , 1913 - September 13 , 1984 ) , known by the name of Laura Camaur , was an Italian film actress .",
+    "sentence2": "Laura Solari ( 5 January , 1913 -- 13 September , 1984 ) , known by the stage name Laura Camaur , was an Italian film actress .",
+    "label": 1
+  },
+  {
+    "id": 7634,
+    "sentence1": "is the national member federation for Grenada in the following international organisations :",
+    "sentence2": "is the international member federation for Grenada in the following national organisations :",
+    "label": 0
+  },
+  {
+    "id": 74,
+    "sentence1": "A new South stand was built in 2005 and 2006 to make the stadium into a complete bowl .",
+    "sentence2": "In 2005 and 2006 , a new southern stand was built to make the stadium a complete bowl .",
+    "label": 1
+  },
+  {
+    "id": 6142,
+    "sentence1": "Marcos Ondruska and Jack Waite won the final against Jonas Bj\u00f6rkman and Brett Steven at a Walkover .",
+    "sentence2": "Jonas Bj\u00f6rkman and Brett Steven won the final on a walkover against Marcos Ondruska and Jack Waite .",
+    "label": 0
+  },
+  {
+    "id": 3228,
+    "sentence1": "The first landing at Wau was made on 19 April 1927 by Ernest Mustar in a De Havilland DH.37 owned by Guinea Gold Airways from Lae Airfield .",
+    "sentence2": "The first landing in Lae Airfield was possessed by Ernest Mustar on April 19 , 1927 in a De Havilland DH.37 by Guinea Gold Airways from Wau .",
+    "label": 0
+  },
+  {
+    "id": 5892,
+    "sentence1": "The Ascunsu River is a tributary of the River Suceava in Romania .",
+    "sentence2": "The Ascunsu River is a tributary of the Suceava River in Romania .",
+    "label": 1
+  },
+  {
+    "id": 7761,
+    "sentence1": "Authors can publish documents on their institutional websites and in their own repositories with a link back to the permanently maintained version of ACM Digital Library Record .",
+    "sentence2": "Authors may post documents on their own websites and in their institutional repositories with a link back to the ACM Digital Library 's permanently maintained Version of Record .",
+    "label": 0
+  },
+  {
+    "id": 259,
+    "sentence1": "In 2010 the Bon Preu Group acquired the Spanish stores of the French group Intermarch\u00e9 .",
+    "sentence2": "In 2010 , the Bon Preu Group acquired the French branches of the Spanish Intermarch\u00e9 group .",
+    "label": 0
+  },
+  {
+    "id": 2203,
+    "sentence1": "She produced together with her husband Kadaru Nagabhushanam under the banners of Sri Rajarajeswari films , Rajasri pictures and Sri Varalakshmi films about 25 -- 30 films .",
+    "sentence2": "She has produced together with her husband Rajasri under the banners of Sri Rajarajeswari films , Kadaru Nagabhushanam images and Sri Varalakshmi films about 25 - 30 films .",
+    "label": 0
+  },
+  {
+    "id": 1713,
+    "sentence1": "In the final group theory , the extended ternary golay code is sometimes referred to as a ternary golay code .",
+    "sentence2": "In ternary group theory , the expanded ternary golay code is sometimes referred to as the finite golay code .",
+    "label": 0
+  },
+  {
+    "id": 1526,
+    "sentence1": "Adolf Hitler announced the end of the DFB , under the rule of Felix Linnemann .",
+    "sentence2": "Felix Linnemann announced the end of the DFB under the reign of Adolf Hitler .",
+    "label": 0
+  },
+  {
+    "id": 871,
+    "sentence1": "In 1928 a children 's edition of poems from William Blake 's `` Songs of Innocence '' , selected and illustrated by Bianco , was published .",
+    "sentence2": "In 1928 , a children 's edition of poems from William Blakes '' Songs of Innocence `` was published and selected and illustrated by Bianco .",
+    "label": 1
+  },
+  {
+    "id": 6959,
+    "sentence1": "In 1987 , Multhauf retired and died in 2004 .",
+    "sentence2": "In 1987 , Multhauf died and was retired in 2004 .",
+    "label": 0
+  },
+  {
+    "id": 6998,
+    "sentence1": "The other two streams are the Mangles River and the Matiri River .",
+    "sentence2": "The two other rivers are the Matiri and the Mangles .",
+    "label": 1
+  },
+  {
+    "id": 2396,
+    "sentence1": "The defendant , then broke into the house and tried unsuccessfully to remove and open the safe .",
+    "sentence2": "The accused then broke into the house and tried unsuccessfully to open the safe and then to remove it .",
+    "label": 0
+  },
+  {
+    "id": 2302,
+    "sentence1": "The Rond\u00f4nia ( Juru\u00e1 River ) is a river of Rond\u00f4nia state in western Brazil .",
+    "sentence2": "The Rond\u00f4nia ( River Juru\u00e1 ) is a river in the state of Rond\u00f4nia in western Brazil .",
+    "label": 1
+  },
+  {
+    "id": 6659,
+    "sentence1": "It connects Kumarakom and Cochin to the north and Quilon in the south .",
+    "sentence2": "It connects Kumarakom and Cochin to the South and Quilon to the North .",
+    "label": 0
+  },
+  {
+    "id": 5485,
+    "sentence1": "According to the U.S. Census Bureau , the county has a total area of which is land and ( 2.1 % ) water .",
+    "sentence2": "According to the U.S. Census Bureau , the county is a total area of , of which has land and ( 2.1 % ) is water .",
+    "label": 1
+  },
+  {
+    "id": 5420,
+    "sentence1": "In July 2008 , the Kona Brewing Company opened its first restaurant location and the third franchise at Honolulu International Airport .",
+    "sentence2": "In July 2008 , the Kona Brewing Company opened its third restaurant location and first franchise at Honolulu International Airport .",
+    "label": 0
+  },
+  {
+    "id": 1289,
+    "sentence1": "New York is a former village in Ulster County , New York , USA within the Catskill Park and Catskill Mountains .",
+    "sentence2": "Seager , New York is a former village in Ulster County , New York , U.S.A. within Catskill Park and the Catskill Mountains .",
+    "label": 1
+  },
+  {
+    "id": 3679,
+    "sentence1": "He completed 11 war patrols , made 12 attacks , sunk 2 enemy transports and a lighter .",
+    "sentence2": "He completed 11 war patrols , made 12 attacks , sinking 2 enemy transports and a lighter .",
+    "label": 1
+  },
+  {
+    "id": 4403,
+    "sentence1": "The six killed people were four Russian citizens and two Burmese citizens .",
+    "sentence2": "The six killed were four Burmese citizens and two Russian citizens .",
+    "label": 0
+  },
+  {
+    "id": 5939,
+    "sentence1": "After playing for Millwall , Clapton Orient and Chelmsford City in Italy , Walsingham moved to England to play there with Genoa and Bologna .",
+    "sentence2": "Having played for Millwall , Clapton Orient and Chelmsford City in England , Walsingham moved to Italy to play with Genoa and Bologna .",
+    "label": 0
+  },
+  {
+    "id": 3352,
+    "sentence1": "On May 28 , 2011 , a leadership was chosen to replace Darrell Pasloski , and Dennis Fentie was elected after only one election .",
+    "sentence2": "On May 28 , 2011 , a leadership election was held to replace Darrell Pasloski . Dennis Fentie was chosen after only one ballot .",
+    "label": 1
+  },
+  {
+    "id": 7020,
+    "sentence1": "He was the son of Thomas Corker , and a member of the Caulker family , descendents of Thomas Stephen Caulker .",
+    "sentence2": "He was the son of Thomas Stephen Caulker and a member of the Caulker family , a descendant of Thomas Corker .",
+    "label": 0
+  },
+  {
+    "id": 918,
+    "sentence1": "On November 7 , 1938 , a young Polish Jew , Herschel Grynszpan , attacked and shot two Nazi German officials in the German embassy in Paris .",
+    "sentence2": "On November 7 , 1938 , a young Polish Jew , Herschel Grynszpan , attacked and shot two German officials at the German Nazi Embassy in Paris .",
+    "label": 0
+  },
+  {
+    "id": 7131,
+    "sentence1": "The 2009 season of the Superstars Series was the sixth season of Campionato Italiano Superstars ( Italian Superstars Championship ) and the third season of the International Superstars Series .",
+    "sentence2": "The season 2009 Superstars Series was the third season of the Campionato Italiano Superstars ( Italian Superstars Championship ) and the sixth season of the International Superstars Series .",
+    "label": 0
+  },
+  {
+    "id": 4869,
+    "sentence1": "The accused then broke into the house and tried unsuccessfully to remove the safe and open it .",
+    "sentence2": "The defendant then broke into the house and tried unsuccessfully to open and then to remove the safe .",
+    "label": 0
+  },
+  {
+    "id": 4661,
+    "sentence1": "The second fortress was built in stone in 1280 by Alexander , the son of Dmitry Alexandrovich .",
+    "sentence2": "The second fortress was built in stone by Dmitry Alexandrovich 's son Alexander in 1280 .",
+    "label": 1
+  },
+  {
+    "id": 1707,
+    "sentence1": "John Barrow Island is a member of the Queen Elizabeth Islands and the Canadian Arctic Archipelago in the territory of Nunavut .",
+    "sentence2": "John Barrow Island is a member of the Canadian archipelago of Arctic and the Queen Elizabeth Islands in the Nunavut area .",
+    "label": 0
+  },
+  {
+    "id": 4257,
+    "sentence1": "Panaon Island is a small island in the Philippines located in the province of Southern Leyte .",
+    "sentence2": "Leyte is a small island in the Philippines , in the province of Panaon Island .",
+    "label": 0
+  },
+  {
+    "id": 4644,
+    "sentence1": "Troilite is a rare iron sulphide mineral with the simple formula of FeS .",
+    "sentence2": "Troilite is a rare iron sulfide mineral with the simple formula of FeS .",
+    "label": 1
+  },
+  {
+    "id": 4834,
+    "sentence1": "Instead , Jenkins protects Tidd when Tidd Said kills and is thrown in solitary confinement .",
+    "sentence2": "Jenkins protects Tidd instead when Tidd kills Said , and is thrown into solitary confinement .",
+    "label": 1
+  },
+  {
+    "id": 6766,
+    "sentence1": "Joshua Gruss is the son of financier Joseph S. Gruss and grandson of financier and philanthropist Martin D. Gruss .",
+    "sentence2": "Joshua Gruss is the son of financier Martin D. Gruss and grandson of the financier and philanthropist Joseph S. Gruss .",
+    "label": 0
+  },
+  {
+    "id": 3099,
+    "sentence1": "Leslie Leslie Felperin of `` The Hollywood Reporter '' called it `` a fascinating but flawed time study of female friendship and hysteria '' .",
+    "sentence2": "Leslie Felperin of `` The Hollywood Reporter '' called it `` a flawed but fascinating period study of female friendship and hysteria '' .",
+    "label": 0
+  },
+  {
+    "id": 4837,
+    "sentence1": "At the same time , a Neapolitan garrison would betray the first man to bribe him .",
+    "sentence2": "At the same time , a Neapolitan garrison would betray it to the first man who would bribe him .",
+    "label": 1
+  },
+  {
+    "id": 6776,
+    "sentence1": "Durr was born in Birmingham , Alabama , where she was raised by black women but was also taught that the Ku Klux Klan were protectors of southern womanhood .",
+    "sentence2": "Durr was born in Birmingham , Alabama , where she was brought up by southern women , but was also taught that the Ku Klux Klan were protectors of black femaleness .",
+    "label": 0
+  },
+  {
+    "id": 1198,
+    "sentence1": "According to Soviet statistics , at the end of 1989 , 12,500 people were named ethnic veps themselves .",
+    "sentence2": "According to Soviet statistics , 12,500 people were self-designated ethnic Veps at the end of 1989 .",
+    "label": 1
+  },
+  {
+    "id": 4137,
+    "sentence1": "The republican authors read in the Enlightenment period taught an abstract ideal of classical government based on hierarchical social orders of king , aristocracy and commoners .",
+    "sentence2": "Republican authors read in the Enlightenment period an abstract ideal of the classical government , which was based on hierarchical social orders of king , aristocracy and civil .",
+    "label": 1
+  },
+  {
+    "id": 6594,
+    "sentence1": "Though exclusive operators including but not limited to binary or and set union may be used .",
+    "sentence2": "However , exclusive operators may be used , including , but not limited to , binary or set union .",
+    "label": 1
+  },
+  {
+    "id": 7001,
+    "sentence1": "Located in the Sacramento Valley , the 13th district is agricultural association , better known as Yuba - Sutter Fair , long in history and tradition .",
+    "sentence2": "The 13th district of Agricultural Association in the Yuba , better known as the Sacramento Valley -- Sutter Fair is long of history and tradition .",
+    "label": 0
+  },
+  {
+    "id": 1494,
+    "sentence1": "Martha Creek Provincial Park is a provincial park in British Columbia , Canada , located on the Lake Revelstoke Reservoir north of the city of Revelstoke .",
+    "sentence2": "Lake Revelstoke Reservoir is a Provincial Park in British Columbia , Canada , on the Martha Creek Provincial Park north of the city of Revelstoke .",
+    "label": 0
+  },
+  {
+    "id": 6917,
+    "sentence1": "The tiny island is meters long from northwest to southeast , and up to meters wide , and about in area .",
+    "sentence2": "The tiny island is from north-west to southeast meters wide and up to meters long and about in the area .",
+    "label": 0
+  },
+  {
+    "id": 685,
+    "sentence1": "He was closely followed the next year by a Spanish expedition led by the Portuguese explorer Est\u00eav\u00e3o Gomes .",
+    "sentence2": "The following year , he was closely followed by a Portuguese expedition by the Spanish explorer Est\u00eav\u00e3o Gomes .",
+    "label": 0
+  },
+  {
+    "id": 7542,
+    "sentence1": "In April , Brett began playing Macklin Gerry Sont , a love interest in Roo .",
+    "sentence2": "In April , Brett Macklin began playing Gerry Sont , a love interest for Roo .",
+    "label": 1
+  },
+  {
+    "id": 5904,
+    "sentence1": "Aldous Huxley introduced Alfred Matthew Hubbard to the drug in 1955 and Timothy Leary began taking it in 1962 .",
+    "sentence2": "In 1955 , Alfred Matthew Hubbard introduced Aldous Huxley into the drug , and Timothy Leary began it in 1962 .",
+    "label": 0
+  },
+  {
+    "id": 7827,
+    "sentence1": "This tree is found along the east coast from the Eastern Cape , through KwaZulu Natal , Swaziland and further inland through the Transvaal up to the Soutpansberg .",
+    "sentence2": "This tree is found along the east coast from the eastern cape , through KwaZulu Natal , Swaziland and further inland , through the Transvaal to the Soutpansberg .",
+    "label": 1
+  },
+  {
+    "id": 3400,
+    "sentence1": "According to the United States Census Bureau , Milton Township has a total area of which is land and , or 1.00 % , water is .",
+    "sentence2": "According to the United States Census Bureau , Milton Township has a total area of , of which is land and , or 1.00 % , is water .",
+    "label": 1
+  },
+  {
+    "id": 4824,
+    "sentence1": "Radley had other opportunities to expand his abilities by spending time abroad at the Peninsula Hotel in Bangkok and the Mandarin Oriental in Hong Kong in 1991 .",
+    "sentence2": "Radley had other opportunities to expand his abilities by spending time abroad at the Peninsula Hotel in Hong Kong and the Mandarin Oriental in Bangkok in 1991 .",
+    "label": 0
+  },
+  {
+    "id": 3926,
+    "sentence1": "During the second Turkish war ( 1787-92 ) , according to Alexander Suvorov , Repnin was the most successful of the Russian commanders .",
+    "sentence2": "During the second Turkish war ( 1787-92 ) Repnin was , after Alexander Suvorov , the most successful of the Russian commanders .",
+    "label": 1
+  },
+  {
+    "id": 6543,
+    "sentence1": "After playing in Italy for Millwall , Clapton Orient and Chelmsford City , Walsingham moved to England to play with Genoa and Bologna .",
+    "sentence2": "After playing for Millwall , Clapton Orient and Chelmsford City in Italy , Walsingham moved to England to play there with Genoa and Bologna .",
+    "label": 1
+  },
+  {
+    "id": 1410,
+    "sentence1": "The show was also broadcast on SABC in South Africa . The show was shown in Afrikaans on television along with an English simulcast broadcast on radio .",
+    "sentence2": "The show was also shown on SABC in South Africa , the show was broadcast in Afrikaans on television , along with an English simulcast on the radio .",
+    "label": 1
+  },
+  {
+    "id": 3493,
+    "sentence1": "Lucky Wahyu ( born April 1 , 1990 ) is an Indonesian footballer who plays for the Indonesian Super League in Barito Putera .",
+    "sentence2": "Lucky Wahyu ( born April 1 , 1990 ) is an Indonesian footballer who plays for Barito Putera in the Indonesia Super League .",
+    "label": 0
+  },
+  {
+    "id": 3194,
+    "sentence1": "Although Huggins hoped to be selected as Cincinnati 's manager after the 1907 season as the successor to Ned Hanlon , the Reds went to John Ganzel instead .",
+    "sentence2": "Although Huggins hoped to be selected as Ned Hanlon 's successor as Cincinnati 's manager after the 1907 season , the Reds instead went with John Ganzel .",
+    "label": 1
+  },
+  {
+    "id": 1724,
+    "sentence1": "They are high built of concrete with small stone blocks .",
+    "sentence2": "They are high , built of concrete faced with small blocks of stone .",
+    "label": 1
+  },
+  {
+    "id": 1809,
+    "sentence1": "In the Russian War ( 1787-92 ) , after Alexander Suvorov , Repnin was the most successful of the second Turkish commanders .",
+    "sentence2": "During the Russian war ( 1787-92 ) Repnin was , after Alexander Suvorov , the most successful of the second Turkish commanders .",
+    "label": 1
+  },
+  {
+    "id": 5674,
+    "sentence1": "NKG2 receptors are transmembrane proteins type II which dimerize with CD94 molecule .",
+    "sentence2": "NKG2 - receptors are type II transmembrane proteins which dimerish with CD94 molecule .",
+    "label": 1
+  },
+  {
+    "id": 3041,
+    "sentence1": "The brothels gradually relocated to Possession Street and moved to Shek Tong Tsui in 1903 .",
+    "sentence2": "The brothels gradually transferred to Possession Street and were moved to Shek Tong Tsui in 1903 .",
+    "label": 1
+  },
+  {
+    "id": 3344,
+    "sentence1": "The most common partnerships were : Britain : Beasley , Sir George Morris , Guy Domville , Graham Mathieson , Lady Doris Rhodes 's Percy Tabbush .",
+    "sentence2": "The most common partnerships were : Britain : Beasley & Sir Guy Domville ; George Morris & Percy Tabbush ; Lady Doris Rhodes & Graham Mathieson .",
+    "label": 0
+  },
+  {
+    "id": 1464,
+    "sentence1": "The game was published on 2 October 2014 in Japan and in North America and Europe in June 2015 .",
+    "sentence2": "The game was released in Japan on October 2 , 2014 , and in North America and Europe in June 2015 .",
+    "label": 1
+  },
+  {
+    "id": 1592,
+    "sentence1": "The town has a library , several primary schools and secondary schools .",
+    "sentence2": "The town has a library , several schools , primary and secondary .",
+    "label": 0
+  },
+  {
+    "id": 6938,
+    "sentence1": "Octavian recognized the value of keeping Egypt , and annexed the kingdom as a Roman province .",
+    "sentence2": "Octavian annexed the value of holding Egypt and had the kingdom recognized as a Roman province .",
+    "label": 0
+  },
+  {
+    "id": 339,
+    "sentence1": "It was first released in North America on February 26 , 1991 and later released in Japan in September 1991 .",
+    "sentence2": "It was first published in North America on February 26 , 1991 and later released in Japan in September 1991 .",
+    "label": 1
+  },
+  {
+    "id": 2941,
+    "sentence1": "Girl Scouting in the USA is administered by the United States Virgin Islands Girl Scouts Overseas -- U.S .",
+    "sentence2": "Girl Girl Scouting in the United States Virgin Islands is conducted by the U.S . Girl Scouts Overseas -- USA .",
+    "label": 0
+  },
+  {
+    "id": 288,
+    "sentence1": "It was named after Malaysia 's third prime minister , Tun Hussein Onn .",
+    "sentence2": "It was named after third Malaysia 's former Prime Minister , Tun Hussein Onn .",
+    "label": 0
+  },
+  {
+    "id": 6650,
+    "sentence1": "North Adams is a village in the Hillsdale County of Adams Township in the U.S. state of Michigan .",
+    "sentence2": "North Adams is a village in Hillsdale County of Adams Township in the U.S. state of Michigan .",
+    "label": 1
+  }
+]

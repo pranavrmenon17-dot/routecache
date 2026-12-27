@@ -1,0 +1,76 @@
+{
+  "summary": {
+    "cost_saved_pct": 43.99,
+    "guarded_hit_rate_pct": 56.0,
+    "false_hit_reduction_pct": 49.23,
+    "router_f1_pct": 99.0,
+    "router_accuracy_pct": 99.0,
+    "duration_ms": 1009.76
+  },
+  "paws": {
+    "dataset": "paws/labeled_final",
+    "total_pairs": 500,
+    "paraphrase_pairs": 250,
+    "trap_pairs": 250,
+    "exact_hit_rate": 0.4,
+    "exact_false_hit_rate": 0.0,
+    "operating_threshold": 0.95,
+    "guarded_hit_rate": 56.0,
+    "unguarded_hit_rate": 86.8,
+    "guarded_false_hit_rate": 39.6,
+    "unguarded_false_hit_rate": 78.0,
+    "false_hit_rate_reduction_pct": 49.23,
+    "thresholds": [
+      {
+        "threshold": 0.75,
+        "unguarded_hit_rate": 99.6,
+        "unguarded_false_hit_rate": 98.8,
+        "guarded_hit_rate": 62.8,
+        "guarded_false_hit_rate": 48.8
+      },
+      {
+        "threshold": 0.8,
+        "unguarded_hit_rate": 99.2,
+        "unguarded_false_hit_rate": 98.0,
+        "guarded_hit_rate": 62.8,
+        "guarded_false_hit_rate": 48.8
+      },
+      {
+        "threshold": 0.85,
+        "unguarded_hit_rate": 98.8,
+        "unguarded_false_hit_rate": 96.8,
+        "guarded_hit_rate": 62.4,
+        "guarded_false_hit_rate": 48.4
+      },
+      {
+        "threshold": 0.9,
+        "unguarded_hit_rate": 96.8,
+        "unguarded_false_hit_rate": 93.6,
+        "guarded_hit_rate": 61.2,
+        "guarded_false_hit_rate": 46.4
+      },
+      {
+        "threshold": 0.95,
+        "unguarded_hit_rate": 86.8,
+        "unguarded_false_hit_rate": 78.0,
+        "guarded_hit_rate": 56.0,
+        "guarded_false_hit_rate": 39.6
+      }
+    ]
+  },
+  "dolly": {
+    "dataset": "databricks/databricks-dolly-15k",
+    "test_samples": 401,
+    "accuracy_pct": 99.0,
+    "f1_macro_pct": 99.0,
+    "f1_weighted_pct": 99.0,
+    "small_count": 189,
+    "large_count": 212,
+    "small_pct": 47.13,
+    "large_pct": 52.87,
+    "baseline_cost_usd": 1.203,
+    "routed_cost_usd": 0.6738,
+    "cost_saved_pct": 43.99,
+    "router_threshold": 0.7
+  }
+}
